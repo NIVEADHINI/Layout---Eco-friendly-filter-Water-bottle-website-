@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>White Navbar</title>
+  <link href="https://fonts.googleapis.com/css2?family=ADLaM+Display&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'ADLaM Display', cursive;
+    }
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: white;
+      padding: 0.5rem 2rem;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    .nav-left,
+    .nav-right {
+      display: flex;
+      align-items: center;
+    }
+
+    .nav-left img.logo {
+      height: 60px;
+      margin-right: 2rem;
+    }
+
+    .nav-links a {
+      margin-right: 1.5rem;
+      text-decoration: none;
+      color: #007BFF;
+      font-size: 1.2rem;
+      transition: color 0.3s ease;
+    }
+
+    .nav-links a:hover {
+      color: #0056b3;
+    }
+
+    .nav-right img.icon {
+      height: 35px;
+      margin-left: 1.5rem;
+      cursor: pointer;
+    }
+
+    @media (max-width: 768px) {
+      .nav-links a {
+        margin-right: 1rem;
+        font-size: 0.9rem;
+      }
+
+      .nav-right img.icon {
+        height: 20px;
+        margin-left: 1rem;
+      }
+    }
+    /* Footer Styles */
+.footer {
+  background: url('foot.jpg') no-repeat center center/cover;
+  color: white;
+  font-family: 'ADLaM Display', cursive;
+}
+
+.footer-overlay {
+  padding: 2rem 1rem 1rem;
+  text-align: center;
+}
+
+.footer-columns {
+  display: flex;
+  justify-content: center;
+  gap: 5rem;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.column h3 {
+  margin-bottom: 0.5rem;
+  font-size: 1.5rem;
+}
+
+.column a {
+  color: white;
+  text-decoration: none;
+  margin: 0.3rem 0;
+  font-size: 1.2rem;
+  transition: color 0.3s ease;
+}
+
+.column a:hover {
+  color: #ddd;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.social-icons img {
+  width: 38px;
+  height: 38px;
+  cursor: pointer;
+}
+
+.footer-bottom {
+  background-color: #000;
+  color: white;
+  padding: 0.5rem;
+  font-size: 0.85rem;
+}
+/* Full Banner Styles */
+.full-banner {
+  background: url('osban.png') no-repeat center center/cover;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  color: white;
+  font-family: 'ADLaM Display', cursive;
+  text-align: center;
+}
+@media (max-width: 1024px) {
+  .full-banner {
+    height: 60vh;
+  }
+}
+
+@media (max-width: 768px) {
+  .full-banner {
+    height: 50vh;
+    padding: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .full-banner {
+    height: 40vh;
+  }
+
+  .full-banner h1 {
+    font-size: 1.6rem;
+  }
+
+  .full-banner p {
+    font-size: 0.85rem;
+  }
+}
+/* Base Styles */
+.our-story {
+  font-family: 'ADLaM Display', cursive;
+  background-color: #fff;
+  padding: 2rem 1rem;
+  text-align: left;
+}
+
+.story-header {
+  background-color: #d0e7ff;
+  text-align: center;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+}
+
+.story-header h1 {
+  color: #007BFF;
+  font-size: 2.5rem;
+  margin: 0;
+}
+
+.highlight {
+  font-size: 1.2rem;
+  color: #007BFF;
+  font-weight: bold;
+}
+
+.story-intro {
+  max-width: 900px;
+  margin: 0 auto 2rem;
+}
+
+.story-intro ul {
+  margin-left: 1.5rem;
+  padding-left: 1rem;
+}
+
+.story-intro li {
+  margin-bottom: 0.5rem;
+  font-size: 1.2rem;
+  color: black;
+}
+
+.story-split {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  margin: 2rem auto;
+  max-width: 900px;
+  flex-wrap: wrap;
+}
+
+.story-split.reverse {
+  flex-direction: row-reverse;
+}
+
+.story-left,
+.story-right {
+  flex: 1;
+  min-width: 280px;
+}
+
+.story-left img,
+.story-right img {
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+.story-left p,
+.story-right p {
+  font-size: 1.2rem;
+  color: black;
+  line-height: 1.6;
+}
+
+.impact-row {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  margin-top: 2rem;
+}
+
+.impact-card {
+  flex: 1 1 200px;
+  max-width: 150px;
+  text-align: center;
+}
+
+.impact-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.impact-card p {
+  font-size: 0.9rem;
+  color: grey;
+  margin-top: 0.5rem;
+}
+
+/* 📱 Media Queries */
+@media (max-width: 768px) {
+  .story-header h1 {
+    font-size: 1.6rem;
+  }
+
+  .story-intro li,
+  .story-left p,
+  .story-right p {
+    font-size: 0.95rem;
+  }
+
+  .impact-card {
+    max-width: 20%;
+  }
+}
+
+@media (max-width: 480px) {
+  .story-header h1 {
+    font-size: 1.4rem;
+  }
+
+  .story-intro li,
+  .story-left p,
+  .story-right p {
+    font-size: 0.9rem;
+  }
+
+  .impact-card {
+    max-width: 100%;
+  }
+}
+  </style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-left">
+      <img src="logo.png" alt="Logo" class="logo" />
+      <div class="nav-links">
+        <a href="home.html">Home</a>
+        <a href="our.html">Our Story</a>
+        <a href="tech.html">Technology</a>
+        <a href="shop.html">Shop</a>
+        <a href="faq.html">FAQ</a>
+        <a href="cont.html">Contact</a>
+      </div>
+    </div>
+    <div class="nav-right">
+  <a href="acc.html">
+    <img src="acc.jpg" alt="Account" class="icon" />
+  </a>
+  <a href="cart.html">
+    <img src="cart.png" alt="Cart" class="icon" />
+  </a>
+</div>
+  </nav>
+
+  <section class="full-banner">
+</section>
+
+<section class="our-story">
+  <header class="story-header">
+    <h1>Our Story</h1>
+  </header>
+
+  <div class="story-intro">
+    <p class="highlight">We envision a world where everyone has access to clean drinking water, without Single-use plastics.</p>
+    <ul>
+      <li>Water-to-Go are experts in water filtrations for consumers concerned about getting sick from contaminated water while traveling, hiking, backpacking or just drinking from their home tap.</li>
+      <li>Twelve years ago Water-to-Go developed a water filter bottle used by over half a million people worldwide.</li>
+      <li>One Water-to-Go filter replaces 400 single-use plastic bottles that would otherwise end up in landfill and oceans.</li>
+      <li>We believe in sustainable, eco-friendly travel. We have the only bioplastic water filter bottle made from sustainably-sourced sugarcane. Our packaging is made from recycled cardboard and printed with vegetable inks.</li>
+      <li>Everyone deserves safe clean water without single-use plastic. We are helping make that a reality.</li>
+    </ul>
+  </div>
+
+  <div class="story-split">
+    <div class="story-left">
+      <h2 class="highlight">Wise adventurers aren't reckless.</h2>
+      <p>
+        We've spent hundreds of nights in tents in the backcountry and thousands of days in the developing world. We've worked, played and lived in places where having access to safe, clean water is a necessity.
+      </p>
+    </div>
+    <div class="story-right">
+      <img src="os1.png" alt="Adventurers" />
+    </div>
+  </div>
+
+  <div class="story-split reverse">
+    <div class="story-left">
+      <img src="os2.png" alt="Charity Water" />
+    </div>
+    <div class="story-right">
+      <h2 class="highlight">Access to clean water</h2>
+      <p>
+        charity: Water is an organization that brings clean, safe drinking water to communities in developing countries. This year, Grayly is sponsoring the rehabilitation of a well for a community in Malawi. The project will provide access to safe drinking water for an entire community, drastically reducing water-related diseases and giving time back to women and children.
+      </p>
+    </div>
+  </div>
+
+  <div class="impact-row">
+    <div class="impact-card">
+      <img src="osf1.png" alt="Plastic Bottles Saved" />
+      <p>500 Single-use plastic bottles replaced by one filter</p>
+    </div>
+    <div class="impact-card">
+      <img src="osf2.png" alt="CO2 Saved" />
+      <p>25 Kg CO₂ replaced by one filter</p>
+    </div>
+    <div class="impact-card">
+      <img src="osf3.png" alt="Happy Customers" />
+      <p>1,00,000+ happy customers around the world</p>
+    </div>
+    <div class="impact-card">
+      <img src="osf4.png" alt="Plastic Bottles Over Decade" />
+      <p>1 Million plastic bottles replaced over last decade</p>
+    </div>
+  </div>
+</section>
+
+
+
+</body>
+<!-- Footer Section -->
+<footer class="footer">
+  <div class="footer-overlay">
+    <div class="footer-columns">
+      <div class="column">
+        <h3>Quick Links</h3>
+        <a href="home.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="our.html">Our Story</a>
+      </div>
+      <div class="column">
+        <h3>Products</h3>
+        <a href="shop.html">Water Bottles</a>
+        <a href="shop.html">Accessories</a>
+      </div>
+      <div class="column">
+        <h3>Customer Service</h3>
+        <a href="cont.html">Contact</a>
+        <a href="acc.html">Account</a>
+        <a href="cart.html">Cart</a>
+        <a href="track.html">Tracking Order</a>
+      </div>
+      <div class="column">
+        <h3>Policies</h3>
+        <a href="term.html">Terms & Condition</a>
+        <a href="acce.html">Accessibility Statement</a>
+        <a href="ref.html">Refund & Return Policy</a>
+      </div>
+    </div>
+
+    <div class="social-icons">
+      <img src="face.jpg" alt="Facebook" />
+      <img src="in.jpg" alt="Instagram" />
+      <img src="tw.jpg" alt="Twitter" />
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Ec Filter Bottles. All Rights Reserved</p>
+    </div>
+  </div>
+</footer>
+</html>

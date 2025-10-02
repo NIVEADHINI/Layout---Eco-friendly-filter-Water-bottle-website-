@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>White Navbar</title>
+  <link href="https://fonts.googleapis.com/css2?family=ADLaM+Display&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'ADLaM Display', cursive;
+    }
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: white;
+      padding: 0.5rem 2rem;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    .nav-left,
+    .nav-right {
+      display: flex;
+      align-items: center;
+    }
+
+    .nav-left img.logo {
+      height: 60px;
+      margin-right: 2rem;
+    }
+
+    .nav-links a {
+      margin-right: 1.5rem;
+      text-decoration: none;
+      color: #007BFF;
+      font-size: 1.2rem;
+      transition: color 0.3s ease;
+    }
+
+    .nav-links a:hover {
+      color: #0056b3;
+    }
+
+    .nav-right img.icon {
+      height: 35px;
+      margin-left: 1.5rem;
+      cursor: pointer;
+    }
+
+    @media (max-width: 768px) {
+      .nav-links a {
+        margin-right: 1rem;
+        font-size: 0.9rem;
+      }
+
+      .nav-right img.icon {
+        height: 20px;
+        margin-left: 1rem;
+      }
+    }
+    /* Footer Styles */
+.footer {
+  background: url('foot.jpg') no-repeat center center/cover;
+  color: white;
+  font-family: 'ADLaM Display', cursive;
+}
+
+.footer-overlay {
+  padding: 2rem 1rem 1rem;
+  text-align: center;
+}
+
+.footer-columns {
+  display: flex;
+  justify-content: center;
+  gap: 5rem;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.column h3 {
+  margin-bottom: 0.5rem;
+  font-size: 1.5rem;
+}
+
+.column a {
+  color: white;
+  text-decoration: none;
+  margin: 0.3rem 0;
+  font-size: 1.2rem;
+  transition: color 0.3s ease;
+}
+
+.column a:hover {
+  color: #ddd;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.social-icons img {
+  width: 38px;
+  height: 38px;
+  cursor: pointer;
+}
+
+.footer-bottom {
+  background-color: #000;
+  color: white;
+  padding: 0.5rem;
+  font-size: 0.85rem;
+}
+/* Base Styles */
+.checkout-flow {
+  font-family: 'ADLaM Display', cursive;
+  padding: 2rem 1rem;
+  max-width: 1000px;
+  margin: auto;
+  background-color: #fff;
+}
+
+/* Step Indicators */
+.step-indicators {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.step {
+  width: 40px;
+  height: 40px;
+  border: 2px solid #007BFF;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 36px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.step:hover {
+  background-color: #28a745;
+  color: white;
+}
+
+.line {
+  width: 60px;
+  height: 2px;
+  background-color: #ccc;
+}
+
+/* Step Blocks */
+.step-block {
+  display: none;
+}
+
+.step-block.active {
+  display: block;
+}
+
+/* Checkout Grid */
+.checkout-grid {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.checkout-left,
+.checkout-right {
+  flex: 1;
+  min-width: 280px;
+}
+
+.checkout-left h2 {
+  color: #007BFF;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.checkout-left label {
+  font-weight: bold;
+  color: black;
+  display: block;
+  margin-top: 1rem;
+}
+
+.checkout-left input {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid black;
+  background-color: white;
+  color: black;
+  margin-top: 0.3rem;
+  border-radius: 6px;
+}
+
+.checkout-left input::placeholder {
+  color: grey;
+}
+
+.row-3 {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.row-3 div {
+  flex: 1;
+}
+
+.checkbox {
+  margin-top: 1rem;
+}
+
+.checkout-right h3 {
+  text-align: center;
+  color: black;
+  font-weight: bold;
+}
+
+.cart-item {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  margin: 1rem 0;
+}
+
+.cart-item img {
+  width: 60px;
+  height: 60px;
+  border-radius: 8px;
+}
+
+.summary p {
+  color: grey;
+  display: flex;
+  justify-content: space-between;
+  margin: 0.3rem 0;
+}
+
+.summary .total {
+  color: black;
+  font-weight: bold;
+}
+
+.checkout-right button {
+  background-color: #007BFF;
+  color: white;
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+  margin-top: 1rem;
+}
+
+/* Payment Section */
+.payment-options {
+  max-width: 600px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.payment-options h2 {
+  color: #007BFF;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.payment-options select,
+.payment-options input {
+  padding: 0.6rem;
+  border: 1px solid black;
+  background-color: white;
+  color: black;
+  border-radius: 6px;
+}
+
+.payment-options input::placeholder {
+  color: grey;
+}
+
+.upi-icons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.upi-icons img {
+  width: 70px;
+  height: 50px;
+  border: 1px solid black;
+  border-radius: 6px;
+}
+
+.cod {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.payment-options button {
+  background-color: #007BFF;
+  color: white;
+  padding: 0.8rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+/* Confirmation Section */
+.confirmation {
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+.tick-circle {
+  width: 60px;
+  height: 60px;
+  background-color: #28a745;
+  color: white;
+  border-radius: 50%;
+  font-size: 2rem;
+  line-height: 60px;
+  margin: auto;
+}
+
+.confirmation h2 {
+  margin-top: 1rem;
+  color: black;
+}
+
+.confirmation p {
+  margin: 0.5rem 0;
+  color: black;
+}
+
+.total-line {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+  margin-top: 1rem;
+  color: black;
+}
+
+.back-btn {
+  display: inline-block;
+  background-color: white;
+  color: black;
+  padding: 0.6rem 1.2rem;
+  border: 1px solid black;
+  border-radius: 6px;
+  text-decoration: none;
+  margin-top: 1.5rem;
+}
+
+/* 📱 Media Queries */
+@media (max-width: 768px) {
+  .checkout-grid {
+    flex-direction: column;
+  }
+
+  .row-3 {
+    flex-direction: column;
+  }
+
+  .upi-icons {
+    flex-wrap: wrap;
+  }
+
+  .payment-options button,
+  .checkout-right button {
+    font-size: 0.95rem;
+    padding: 0.6rem 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .step {
+    width: 30px;
+    height: 30px;
+    line-height: 28px;
+    font-size: 0.9rem;
+  }
+
+  .line {
+    width: 40px;
+  }
+
+  .tick-circle {
+    width: 50px;
+    height: 50px;
+    font-size: 1.5rem;
+    line-height: 50px;
+  }
+
+  .back-btn {
+    font-size: 0.9rem;
+    padding: 0.5rem 1rem;
+  }
+}
+  </style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-left">
+      <img src="logo.png" alt="Logo" class="logo" />
+      <div class="nav-links">
+        <a href="home.html">Home</a>
+        <a href="our.html">Our Story</a>
+        <a href="tech.html">Technology</a>
+        <a href="shop.html">Shop</a>
+        <a href="faq.html">FAQ</a>
+        <a href="cont.html">Contact</a>
+      </div>
+    </div>
+    <div class="nav-right">
+  <a href="acc.html">
+    <img src="acc.jpg" alt="Account" class="icon" />
+  </a>
+  <a href="cart.html">
+    <img src="cart.png" alt="Cart" class="icon" />
+  </a>
+</div>
+  </nav>
+
+<section class="checkout-flow">
+  <!-- Step Indicators -->
+  <div class="step-indicators">
+    <div class="step" onclick="showStep(1)">1</div>
+    <div class="line"></div>
+    <div class="step" onclick="showStep(2)">2</div>
+    <div class="line"></div>
+    <div class="step" onclick="showStep(3)">3</div>
+  </div>
+
+  <!-- Step 1: Checkout -->
+  <div id="step1" class="step-block active">
+    <div class="checkout-grid">
+      <div class="checkout-left">
+        <h2 class="blue">Check Out</h2>
+        <label>Full Name</label>
+        <input type="text" placeholder="Full Name" />
+        <label>Mobile Number</label>
+        <input type="text" placeholder="Mobile Number" />
+        <label>Email</label>
+        <input type="email" placeholder="Email" />
+        <label>Address 1</label>
+        <input type="text" placeholder="Address 1" />
+        <label>Address 2</label>
+        <input type="text" placeholder="Address 2" />
+
+        <div class="row-3">
+          <div>
+            <label>City</label>
+            <input type="text" placeholder="City" />
+          </div>
+          <div>
+            <label>State</label>
+            <input type="text" placeholder="State" />
+          </div>
+          <div>
+            <label>Pincode</label>
+            <input type="text" placeholder="Pincode" />
+          </div>
+        </div>
+
+        <div class="checkbox">
+          <input type="checkbox" id="agree" />
+          <strong>I have agree to terms & conditions</strong>
+        </div>
+      </div>
+
+      <div class="checkout-right">
+        <h3>Review your Cart</h3>
+        <hr />
+        <div class="cart-item">
+          <img src="wb1.png" alt="Bottle" />
+          <div>
+            <p>Large Water Purifier Bottle (25oz/75cl)</p>
+            <strong>Rs.4800/-</strong>
+          </div>
+        </div>
+        <hr />
+        <div class="summary">
+          <p>Subtotal <span>Rs.4800</span></p>
+          <p>Shipping <span>Rs.0.00</span></p>
+          <p>Discount <span>Rs.0.00</span></p>
+          <p class="total">Total <span>Rs.4800</span></p>
+        </div>
+        <button onclick="showStep(2)">Pay Now</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Step 2: Payment -->
+  <div id="step2" class="step-block">
+    <h2 class="blue center">Payment Details</h2>
+    <div class="payment-options">
+      <select>
+        <option>Credit/Debit Card</option>
+      </select>
+      <input type="text" placeholder="Card Number" />
+      <input type="text" placeholder="CVV" />
+      <input type="text" placeholder="Expiry Date" />
+      <input type="text" placeholder="Name" />
+
+      <select>
+        <option>UPI</option>
+      </select>
+      <div class="upi-icons">
+        <img src="gp.jpg" />
+        <img src="pay.jpg" />
+        <img src="mas.jpg" />
+        <img src="visa.jpg" />
+      </div>
+
+      <div class="cod">
+        <input type="radio" name="payment" />
+        <label>Cash On Delivery</label>
+      </div>
+
+      <button onclick="showStep(3)">Proceed To Buy</button>
+    </div>
+  </div>
+
+  <!-- Step 3: Confirmation -->
+  <div id="step3" class="step-block">
+    <div class="confirmation center">
+      <div class="tick-circle">✔</div>
+      <h2>Thank you for your Purchase</h2>
+      <p>We've received your order. It will ship in 2–3 working days.</p>
+      <p>Your order number: <strong>#123456789</strong></p>
+
+      <div class="cart-item">
+        <img src="wb1.png" alt="Bottle" />
+        <div>
+          <p>Large Water Purifier Bottle (25oz/75cl)</p>
+          <strong>Rs.4800</strong>
+        </div>
+      </div>
+      <hr />
+      <p class="total-line">Total <span>Rs.4800</span></p>
+
+      <a href="home.html" class="back-btn">Back to Home</a>
+    </div>
+  </div>
+</section>
+
+<script>
+  // Step switching
+  function showStep(stepNumber) {
+    // Hide all step blocks
+    document.querySelectorAll('.step-block').forEach(block => {
+      block.classList.remove('active');
+    });
+
+    // Show selected step
+    document.getElementById(`step${stepNumber}`).classList.add('active');
+
+    // Update step indicators
+    document.querySelectorAll('.step').forEach((step, index) => {
+      step.style.backgroundColor = (index + 1 === stepNumber) ? '#28a745' : '';
+      step.style.color = (index + 1 === stepNumber) ? 'white' : '';
+    });
+  }
+
+  // Optional: Quantity control (if needed)
+  document.querySelectorAll('.quantity-control').forEach(control => {
+    const minus = control.querySelector('button:first-child');
+    const plus = control.querySelector('button:last-child');
+    const count = control.querySelector('span');
+
+    minus.addEventListener('click', () => {
+      let value = parseInt(count.textContent);
+      if (value > 1) count.textContent = value - 1;
+    });
+
+    plus.addEventListener('click', () => {
+      let value = parseInt(count.textContent);
+      count.textContent = value + 1;
+    });
+  });
+</script>
+
+
+</body>
+<!-- Footer Section -->
+<footer class="footer">
+  <div class="footer-overlay">
+    <div class="footer-columns">
+      <div class="column">
+        <h3>Quick Links</h3>
+        <a href="home.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="our.html">Our Story</a>
+      </div>
+      <div class="column">
+        <h3>Products</h3>
+        <a href="shop.html">Water Bottles</a>
+        <a href="shop.html">Accessories</a>
+      </div>
+      <div class="column">
+        <h3>Customer Service</h3>
+        <a href="cont.html">Contact</a>
+        <a href="acc.html">Account</a>
+        <a href="cart.html">Cart</a>
+        <a href="track.html">Tracking Order</a>
+      </div>
+      <div class="column">
+        <h3>Policies</h3>
+        <a href="term.html">Terms & Condition</a>
+        <a href="acce.html">Accessibility Statement</a>
+        <a href="ref.html">Refund & Return Policy</a>
+      </div>
+    </div>
+
+    <div class="social-icons">
+      <img src="face.jpg" alt="Facebook" />
+      <img src="in.jpg" alt="Instagram" />
+      <img src="tw.jpg" alt="Twitter" />
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Ec Filter Bottles. All Rights Reserved</p>
+    </div>
+  </div>
+</footer>
+</html>

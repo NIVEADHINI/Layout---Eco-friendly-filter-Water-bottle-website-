@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>White Navbar</title>
+  <link href="https://fonts.googleapis.com/css2?family=ADLaM+Display&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'ADLaM Display', cursive;
+    }
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: white;
+      padding: 0.5rem 2rem;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    .nav-left,
+    .nav-right {
+      display: flex;
+      align-items: center;
+    }
+
+    .nav-left img.logo {
+      height: 60px;
+      margin-right: 2rem;
+    }
+
+    .nav-links a {
+      margin-right: 1.5rem;
+      text-decoration: none;
+      color: #007BFF;
+      font-size: 1.2rem;
+      transition: color 0.3s ease;
+    }
+
+    .nav-links a:hover {
+      color: #0056b3;
+    }
+
+    .nav-right img.icon {
+      height: 35px;
+      margin-left: 1.5rem;
+      cursor: pointer;
+    }
+
+    @media (max-width: 768px) {
+      .nav-links a {
+        margin-right: 1rem;
+        font-size: 0.9rem;
+      }
+
+      .nav-right img.icon {
+        height: 20px;
+        margin-left: 1rem;
+      }
+    }
+    /* Footer Styles */
+.footer {
+  background: url('foot.jpg') no-repeat center center/cover;
+  color: white;
+  font-family: 'ADLaM Display', cursive;
+}
+
+.footer-overlay {
+  padding: 2rem 1rem 1rem;
+  text-align: center;
+}
+
+.footer-columns {
+  display: flex;
+  justify-content: center;
+  gap: 5rem;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.column h3 {
+  margin-bottom: 0.5rem;
+  font-size: 1.5rem;
+}
+
+.column a {
+  color: white;
+  text-decoration: none;
+  margin: 0.3rem 0;
+  font-size: 1.2rem;
+  transition: color 0.3s ease;
+}
+
+.column a:hover {
+  color: #ddd;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.social-icons img {
+  width: 38px;
+  height: 38px;
+  cursor: pointer;
+}
+
+.footer-bottom {
+  background-color: #000;
+  color: white;
+  padding: 0.5rem;
+  font-size: 0.85rem;
+}
+/* Tracking Order Styles */
+.track-order {
+  font-family: 'ADLaM Display', cursive;
+  text-align: center;
+  padding: 3rem 1rem;
+  background-color: #fff;
+}
+
+.track-order h2 {
+  color: black;
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.track-order .subtext {
+  color: grey;
+  font-size: 1rem;
+  margin-bottom: 2rem;
+}
+
+.track-order form {
+  max-width: 400px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.track-order input {
+  padding: 0.8rem;
+  border: 1px solid black;
+  border-radius: 6px;
+  background-color: white;
+  color: black;
+  font-size: 1rem;
+}
+
+.track-order input::placeholder {
+  color: #aaa;
+}
+
+.track-order button {
+  background-color: #007BFF;
+  color: white;
+  border: none;
+  padding: 0.8rem;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.track-order button:hover {
+  background-color: #0056b3;
+}
+
+/* 📱 Media Queries */
+@media (max-width: 768px) {
+  .track-order h2 {
+    font-size: 1.6rem;
+  }
+
+  .track-order .subtext {
+    font-size: 0.95rem;
+  }
+
+  .track-order input,
+  .track-order button {
+    font-size: 0.95rem;
+    padding: 0.7rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .track-order h2 {
+    font-size: 1.4rem;
+  }
+
+  .track-order .subtext {
+    font-size: 0.9rem;
+  }
+
+  .track-order input,
+  .track-order button {
+    font-size: 0.9rem;
+    padding: 0.6rem;
+  }
+}
+  </style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-left">
+      <img src="logo.png" alt="Logo" class="logo" />
+      <div class="nav-links">
+        <a href="home.html">Home</a>
+        <a href="our.html">Our Story</a>
+        <a href="tech.html">Technology</a>
+        <a href="shop.html">Shop</a>
+        <a href="faq.html">FAQ</a>
+        <a href="cont.html">Contact</a>
+      </div>
+    </div>
+    <div class="nav-right">
+  <a href="acc.html">
+    <img src="acc.jpg" alt="Account" class="icon" />
+  </a>
+  <a href="cart.html">
+    <img src="cart.png" alt="Cart" class="icon" />
+  </a>
+</div>
+  </nav>
+
+<section class="track-order">
+  <h2>TRACKING ORDER</h2>
+  <p class="subtext">Let's track your order first</p>
+
+  <form onsubmit="showPopup(); return false;">
+    <input type="text" placeholder="Order Number" required />
+    <input type="text" placeholder="Mobile Number" required />
+    <button type="submit">FIND MY ORDER</button>
+  </form>
+</section>
+<script>
+  function showPopup() {
+    alert("YOUR ORDER WILL BE ARRIVED SOON");
+  }
+</script>
+
+</body>
+<!-- Footer Section -->
+<footer class="footer">
+  <div class="footer-overlay">
+    <div class="footer-columns">
+      <div class="column">
+        <h3>Quick Links</h3>
+        <a href="home.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="our.html">Our Story</a>
+      </div>
+      <div class="column">
+        <h3>Products</h3>
+        <a href="shop.html">Water Bottles</a>
+        <a href="shop.html">Accessories</a>
+      </div>
+      <div class="column">
+        <h3>Customer Service</h3>
+        <a href="cont.html">Contact</a>
+        <a href="acc.html">Account</a>
+        <a href="cart.html">Cart</a>
+        <a href="track.html">Tracking Order</a>
+      </div>
+      <div class="column">
+        <h3>Policies</h3>
+        <a href="term.html">Terms & Condition</a>
+        <a href="acce.html">Accessibility Statement</a>
+        <a href="ref.html">Refund & Return Policy</a>
+      </div>
+    </div>
+
+    <div class="social-icons">
+      <img src="face.jpg" alt="Facebook" />
+      <img src="in.jpg" alt="Instagram" />
+      <img src="tw.jpg" alt="Twitter" />
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Ec Filter Bottles. All Rights Reserved</p>
+    </div>
+  </div>
+</footer>
+</html>

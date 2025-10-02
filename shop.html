@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>White Navbar</title>
+  <link href="https://fonts.googleapis.com/css2?family=ADLaM+Display&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'ADLaM Display', cursive;
+    }
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: white;
+      padding: 0.5rem 2rem;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    .nav-left,
+    .nav-right {
+      display: flex;
+      align-items: center;
+    }
+
+    .nav-left img.logo {
+      height: 60px;
+      margin-right: 2rem;
+    }
+
+    .nav-links a {
+      margin-right: 1.5rem;
+      text-decoration: none;
+      color: #007BFF;
+      font-size: 1.2rem;
+      transition: color 0.3s ease;
+    }
+
+    .nav-links a:hover {
+      color: #0056b3;
+    }
+
+    .nav-right img.icon {
+      height: 35px;
+      margin-left: 1.5rem;
+      cursor: pointer;
+    }
+
+    @media (max-width: 768px) {
+      .nav-links a {
+        margin-right: 1rem;
+        font-size: 0.9rem;
+      }
+
+      .nav-right img.icon {
+        height: 20px;
+        margin-left: 1rem;
+      }
+    }
+    /* Footer Styles */
+.footer {
+  background: url('foot.jpg') no-repeat center center/cover;
+  color: white;
+  font-family: 'ADLaM Display', cursive;
+}
+
+.footer-overlay {
+  padding: 2rem 1rem 1rem;
+  text-align: center;
+}
+
+.footer-columns {
+  display: flex;
+  justify-content: center;
+  gap: 5rem;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.column h3 {
+  margin-bottom: 0.5rem;
+  font-size: 1.5rem;
+}
+
+.column a {
+  color: white;
+  text-decoration: none;
+  margin: 0.3rem 0;
+  font-size: 1.2rem;
+  transition: color 0.3s ease;
+}
+
+.column a:hover {
+  color: #ddd;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.social-icons img {
+  width: 38px;
+  height: 38px;
+  cursor: pointer;
+}
+
+.footer-bottom {
+  background-color: #000;
+  color: white;
+  padding: 0.5rem;
+  font-size: 0.85rem;
+}
+/* Split Banner Styles */
+.split-banner {
+  display: flex;
+  gap: 2rem;
+  padding: 2rem;
+  font-family: 'ADLaM Display', cursive;
+  background-color: #fff;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+}
+
+.banner-left,
+.banner-right {
+  flex: 1;
+  min-width: 280px;
+  text-align: center;
+}
+
+.banner-left img {
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+.image-card {
+  position: relative;
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.image-card img {
+  width: 100%;
+  display: none;
+  transition: opacity 0.5s ease;
+  border-radius: 8px;
+}
+
+.image-card img.active {
+  display: block;
+}
+
+/* 📱 Media Queries */
+@media (max-width: 768px) {
+  .split-banner {
+    flex-direction: column;
+    padding: 1.5rem;
+  }
+
+  .image-card {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .split-banner {
+    padding: 1rem;
+  }
+
+  .image-card img {
+    border-radius: 6px;
+  }
+}
+/* Tabs */
+.product-tabs {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.tab {
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  margin: 0 1rem;
+  padding: 0.5rem 1rem;
+  color: black;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.tab:hover,
+.tab.active {
+  color: #007BFF;
+  border-bottom: 2px solid #007BFF;
+}
+
+/* Product Blocks */
+.product-block {
+  display: none;
+}
+
+.product-block.active {
+  display: block;
+}
+
+/* Grid Layout */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 80px;
+  padding: 1rem;
+}
+
+/* Product Card */
+.product-card {
+  background-color: white;
+  color: black;
+  padding: 1rem;
+  text-align: center;
+  font-family: 'ADLaM Display', cursive;
+}
+
+.image-container {
+  position: relative;
+  width: 80%;
+  overflow: hidden;
+}
+
+.image-container img {
+  width: 100%;
+  transition: opacity 0.3s ease;
+  border-radius: 8px;
+}
+
+.hover-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+}
+
+.image-container:hover .hover-img {
+  opacity: 1;
+}
+
+.image-container:hover .main-img {
+  opacity: 0;
+}
+
+.price {
+  font-weight: bold;
+}
+
+.stars {
+  color: gold;
+  font-size: 1.2rem;
+  margin: 0.5rem 0;
+}
+
+.cart-btn {
+  display: inline-block;
+  background-color: #007BFF;
+  color: white;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  text-decoration: none;
+  margin-top: 0.5rem;
+  transition: background 0.3s ease;
+}
+
+.cart-btn:hover {
+  background-color: #0056b3;
+}
+
+/* 📱 Media Queries */
+@media (max-width: 768px) {
+  .tab {
+    font-size: 1rem;
+  }
+
+  .product-grid {
+    gap: 1.5rem;
+  }
+
+  .cart-btn {
+    font-size: 0.95rem;
+    padding: 0.5rem 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .tab {
+    display: block;
+    margin: 0.5rem auto;
+  }
+
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+}
+  </style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-left">
+      <img src="logo.png" alt="Logo" class="logo" />
+      <div class="nav-links">
+        <a href="home.html">Home</a>
+        <a href="our.html">Our Story</a>
+        <a href="tech.html">Technology</a>
+        <a href="shop.html">Shop</a>
+        <a href="faq.html">FAQ</a>
+        <a href="cont.html">Contact</a>
+      </div>
+    </div>
+    <div class="nav-right">
+  <a href="acc.html">
+    <img src="acc.jpg" alt="Account" class="icon" />
+  </a>
+  <a href="cart.html">
+    <img src="cart.png" alt="Cart" class="icon" />
+  </a>
+</div>
+  </nav>
+
+<section class="split-banner">
+  <div class="banner-left">
+    <img src="sban.png" alt="Left Side Image" />
+  </div>
+
+  <div class="banner-right">
+    <div class="image-card">
+      <img src="stb1.png" class="slide active" alt="Slide 1" />
+      <img src="stb2.png" class="slide" alt="Slide 2" />
+      <img src="stb3.png" class="slide" alt="Slide 3" />
+    </div>
+  </div>
+</section>
+
+<section class="product-section">
+  <!-- Tabs -->
+  <div class="product-tabs">
+    <button class="tab active" onclick="showBlock('water')">Water Bottle</button>
+    <button class="tab" onclick="showBlock('accessories')">Accessories</button>
+  </div>
+
+  <!-- Water Bottle Block -->
+  <div id="water" class="product-block active">
+    <div class="product-grid">
+      <!-- Example Card -->
+      <div class="product-card">
+        <div class="image-container">
+          <img src="wb1.png" class="main-img" alt="Water Bottle" />
+          <img src="wb1(1).png" class="hover-img" alt="Water Bottle Hover" />
+        </div>
+        <h3>Large Water Purifier Bottle (25oz / 75cl)</h3>
+        <p><span class="price">Rs.4800/-</span> <del>Rs.5200/-</del></p>
+        <div class="stars">★★★★★</div>
+        <a href="addto.html" class="cart-btn">Add to Cart</a>
+      </div>
+      <!-- Repeat for all 12 water bottle cards -->
+       <div class="product-card">
+        <div class="image-container">
+          <img src="wb2.png" class="main-img" alt="Water Bottle" />
+          <img src="wb1(1).png" class="hover-img" alt="Water Bottle Hover" />
+        </div>
+        <h3>Large water Purifier Bottle (25oz / 75cl)- Couples Value Bundle</h3>
+        <p><span class="price">Rs.4800/-</span> <del>Rs.5200/-</del></p>
+        <div class="stars">★★★★★</div>
+        <a href="#" class="cart-btn">Add to Cart</a>
+      </div>
+      <div class="product-card">
+        <div class="image-container">
+          <img src="wb2.png" class="main-img" alt="Water Bottle" />
+          <img src="wb1(1).png" class="hover-img" alt="Water Bottle Hover" />
+        </div>
+        <h3>Large water Purifier Bottle (25oz / 75cl)-Family value Bundle</h3>
+        <p><span class="price">Rs.4800/-</span> <del>Rs.5200/-</del></p>
+        <div class="stars">★★★★★</div>
+        <a href="#" class="cart-btn">Add to Cart</a>
+      </div>
+      <div class="product-card">
+        <div class="image-container">
+          <img src="wb4.png" class="main-img" alt="Water Bottle" />
+          <img src="wb1(1).png" class="hover-img" alt="Water Bottle Hover" />
+        </div>
+        <h3>Small Water Purifier Bottle-(18.5 fl o/55cl)</h3>
+        <p><span class="price">Rs.4800/-</span> <del>Rs.5200/-</del></p>
+        <div class="stars">★★★★★</div>
+        <a href="#" class="cart-btn">Add to Cart</a>
+      </div>
+      <div class="product-card">
+        <div class="image-container">
+          <img src="wb5.png" class="main-img" alt="Water Bottle" />
+          <img src="wb1(1).png" class="hover-img" alt="Water Bottle Hover" />
+        </div>
+        <h3>Small Water Purifier Bottle-(18.5 fl o/55cl)-Couple Value Bundle</h3>
+        <p><span class="price">Rs.4800/-</span> <del>Rs.5200/-</del></p>
+        <div class="stars">★★★★★</div>
+        <a href="#" class="cart-btn">Add to Cart</a>
+      </div>
+      <div class="product-card">
+        <div class="image-container">
+          <img src="wb6.png" class="main-img" alt="Water Bottle" />
+          <img src="wb1(1).png" class="hover-img" alt="Water Bottle Hover" />
+        </div>
+        <h3>Small Water Purifier Bottle-(18.5 fl o/55cl)-Family Value Bundle</h3>
+        <p><span class="price">Rs.4800/-</span> <del>Rs.5200/-</del></p>
+        <div class="stars">★★★★★</div>
+        <a href="#" class="cart-btn">Add to Cart</a>
+      </div>
+      <div class="product-card">
+        <div class="image-container">
+          <img src="wb7.png" class="main-img" alt="Water Bottle" />
+          <img src="wb1(1).png" class="hover-img" alt="Water Bottle Hover" />
+        </div>
+        <h3>OKO Original Filternation Bottle</h3>
+        <p><span class="price">Rs.4800/-</span> <del>Rs.5200/-</del></p>
+        <div class="stars">★★★★★</div>
+        <a href="#" class="cart-btn">Add to Cart</a>
+      </div>
+      <div class="product-card">
+        <div class="image-container">
+          <img src="wb8.png" class="main-img" alt="Water Bottle" />
+          <img src="wb1(1).png" class="hover-img" alt="Water Bottle Hover" />
+        </div>
+        <h3>OKO Original Filter nation Bottle</h3>
+        <p><span class="price">Rs.4800/-</span> <del>Rs.5200/-</del></p>
+        <div class="stars">★★★★★</div>
+        <a href="#" class="cart-btn">Add to Cart</a>
+      </div>
+      <div class="product-card">
+        <div class="image-container">
+          <img src="wb9.png" class="main-img" alt="Water Bottle" />
+          <img src="wb1(1).png" class="hover-img" alt="Water Bottle Hover" />
+        </div>
+        <h3>OKO Original Filter nation Bottle</h3>
+        <p><span class="price">Rs.4800/-</span> <del>Rs.5200/-</del></p>
+        <div class="stars">★★★★★</div>
+        <a href="#" class="cart-btn">Add to Cart</a>
+      </div>
+      <div class="product-card">
+        <div class="image-container">
+          <img src="wb10.png" class="main-img" alt="Water Bottle" />
+          <img src="wb1(1).png" class="hover-img" alt="Water Bottle Hover" />
+        </div>
+        <h3>24oz GeoPress Purifier - Convert</h3>
+        <p><span class="price">Rs.4800/-</span> <del>Rs.5200/-</del></p>
+        <div class="stars">★★★★★</div>
+        <a href="add.html" class="cart-btn">Add to Cart</a>
+      </div>
+      <div class="product-card">
+        <div class="image-container">
+          <img src="wb11.png" class="main-img" alt="Water Bottle" />
+          <img src="wb1(1).png" class="hover-img" alt="Water Bottle Hover" />
+        </div>
+        <h3>24oz GeoPress Purifier - Convert</h3>
+        <p><span class="price">Rs.4800/-</span> <del>Rs.5200/-</del></p>
+        <div class="stars">★★★★★</div>
+        <a href="#" class="cart-btn">Add to Cart</a>
+      </div>
+      <div class="product-card">
+        <div class="image-container">
+          <img src="wb12.png" class="main-img" alt="Water Bottle" />
+          <img src="wb1(1).png" class="hover-img" alt="Water Bottle Hover" />
+        </div>
+        <h3>24oz GeoPress Purifier - Convert</h3>
+        <p><span class="price">Rs.4800/-</span> <del>Rs.5200/-</del></p>
+        <div class="stars">★★★★★</div>
+        <a href="#" class="cart-btn">Add to Cart</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Accessories Block -->
+  <div id="accessories" class="product-block">
+    <div class="product-grid">
+      <!-- Example Card -->
+      <div class="product-card">
+        <div class="image-container">
+          <img src="a1.png" class="main-img" alt="Accessory" />
+          <img src="wb1(1).png" class="hover-img" alt="Accessory Hover" />
+        </div>
+        <h3>Replacement Filter Twin Pack</h3>
+        <p><span class="price">Rs.4200/-</span></p>
+        <div class="stars">★★★★★</div>
+        <a href="add.html" class="cart-btn">Add to Cart</a>
+      </div>
+      <!-- Repeat for all 9 accessory cards -->
+       <div class="product-card">
+        <div class="image-container">
+          <img src="a2.png" class="main-img" alt="Accessory" />
+          <img src="wb1(1).png" class="hover-img" alt="Accessory Hover" />
+        </div>
+        <h3>Replacement Filter Twin Pack</h3>
+        <p><span class="price">Rs.4200/-</span></p>
+        <div class="stars">★★★★★</div>
+        <a href="#" class="cart-btn">Add to Cart</a>
+      </div>
+      <div class="product-card">
+        <div class="image-container">
+          <img src="a3.png" class="main-img" alt="Accessory" />
+          <img src="wb1(1).png" class="hover-img" alt="Accessory Hover" />
+        </div>
+        <h3>Replacement Filter Twin Pack</h3>
+        <p><span class="price">Rs.4200/-</span></p>
+        <div class="stars">★★★★★</div>
+        <a href="#" class="cart-btn">Add to Cart</a>
+      </div>
+      <div class="product-card">
+        <div class="image-container">
+          <img src="a4.png" class="main-img" alt="Accessory" />
+          <img src="wb1(1).png" class="hover-img" alt="Accessory Hover" />
+        </div>
+        <h3>GeoPress Purifier Cartridge</h3>
+        <p><span class="price">Rs.4200/-</span></p>
+        <div class="stars">★★★★★</div>
+        <a href="#" class="cart-btn">Add to Cart</a>
+      </div>
+      <div class="product-card">
+        <div class="image-container">
+          <img src="a5.png" class="main-img" alt="Accessory" />
+          <img src="wb1(1).png" class="hover-img" alt="Accessory Hover" />
+        </div>
+        <h3>GeoPress Purifier Cartridge</h3>
+        <p><span class="price">Rs.4200/-</span></p>
+        <div class="stars">★★★★★</div>
+        <a href="#" class="cart-btn">Add to Cart</a>
+      </div>
+      <div class="product-card">
+        <div class="image-container">
+          <img src="a6.png" class="main-img" alt="Accessory" />
+          <img src="wb1(1).png" class="hover-img" alt="Accessory Hover" />
+        </div>
+        <h3>GeoPress Purifier Cartridge</h3>
+        <p><span class="price">Rs.4200/-</span></p>
+        <div class="stars">★★★★★</div>
+        <a href="#" class="cart-btn">Add to Cart</a>
+      </div>
+      <div class="product-card">
+        <div class="image-container">
+          <img src="a7.png" class="main-img" alt="Accessory" />
+          <img src="wb1(1).png" class="hover-img" alt="Accessory Hover" />
+        </div>
+        <h3>Mission Bottle Sling for filter Bottles</h3>
+        <p><span class="price">Rs.4200/-</span></p>
+        <div class="stars">★★★★★</div>
+        <a href="#" class="cart-btn">Add to Cart</a>
+      </div>
+      <div class="product-card">
+        <div class="image-container">
+          <img src="a8.png" class="main-img" alt="Accessory" />
+          <img src="wb1(1).png" class="hover-img" alt="Accessory Hover" />
+        </div>
+        <h3>Mission Bottle Sling for filter Bottles</h3>
+        <p><span class="price">Rs.4200/-</span></p>
+        <div class="stars">★★★★★</div>
+        <a href="#" class="cart-btn">Add to Cart</a>
+      </div>
+      <div class="product-card">
+        <div class="image-container">
+          <img src="a9.png" class="main-img" alt="Accessory" />
+          <img src="wb1(1).png" class="hover-img" alt="Accessory Hover" />
+        </div>
+        <h3>Mission Bottle Sling for filter Bottles</h3>
+        <p><span class="price">Rs.4200/-</span></p>
+        <div class="stars">★★★★★</div>
+        <a href="#" class="cart-btn">Add to Cart</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  function showBlock(type) {
+    document.querySelectorAll('.product-block').forEach(block => {
+      block.classList.remove('active');
+    });
+    document.getElementById(type).classList.add('active');
+
+    document.querySelectorAll('.tab').forEach(tab => {
+      tab.classList.remove('active');
+    });
+    document.querySelector(`.tab[onclick="showBlock('${type}')"]`).classList.add('active');
+  }
+</script>
+<script>
+  let current = 0;
+  const slides = document.querySelectorAll('.slide');
+
+  function cycleSlides() {
+    slides.forEach((img, i) => {
+      img.classList.toggle('active', i === current);
+    });
+    current = (current + 1) % slides.length;
+  }
+
+  setInterval(cycleSlides, 1000); // Change every 1 second
+</script>
+
+</body>
+<!-- Footer Section -->
+<footer class="footer">
+  <div class="footer-overlay">
+    <div class="footer-columns">
+      <div class="column">
+        <h3>Quick Links</h3>
+        <a href="home.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="our.html">Our Story</a>
+      </div>
+      <div class="column">
+        <h3>Products</h3>
+        <a href="shop.html">Water Bottles</a>
+        <a href="shop.html">Accessories</a>
+      </div>
+      <div class="column">
+        <h3>Customer Service</h3>
+        <a href="cont.html">Contact</a>
+        <a href="acc.html">Account</a>
+        <a href="cart.html">Cart</a>
+        <a href="track.html">Tracking Order</a>
+      </div>
+      <div class="column">
+        <h3>Policies</h3>
+        <a href="term.html">Terms & Condition</a>
+        <a href="acce.html">Accessibility Statement</a>
+        <a href="ref.html">Refund & Return Policy</a>
+      </div>
+    </div>
+
+    <div class="social-icons">
+      <img src="face.jpg" alt="Facebook" />
+      <img src="in.jpg" alt="Instagram" />
+      <img src="tw.jpg" alt="Twitter" />
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Ec Filter Bottles. All Rights Reserved</p>
+    </div>
+  </div>
+</footer>
+</html>

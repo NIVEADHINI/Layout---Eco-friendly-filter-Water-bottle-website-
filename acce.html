@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>White Navbar</title>
+  <link href="https://fonts.googleapis.com/css2?family=ADLaM+Display&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'ADLaM Display', cursive;
+    }
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: white;
+      padding: 0.5rem 2rem;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    .nav-left,
+    .nav-right {
+      display: flex;
+      align-items: center;
+    }
+
+    .nav-left img.logo {
+      height: 60px;
+      margin-right: 2rem;
+    }
+
+    .nav-links a {
+      margin-right: 1.5rem;
+      text-decoration: none;
+      color: #007BFF;
+      font-size: 1.2rem;
+      transition: color 0.3s ease;
+    }
+
+    .nav-links a:hover {
+      color: #0056b3;
+    }
+
+    .nav-right img.icon {
+      height: 35px;
+      margin-left: 1.5rem;
+      cursor: pointer;
+    }
+
+    @media (max-width: 768px) {
+      .nav-links a {
+        margin-right: 1rem;
+        font-size: 0.9rem;
+      }
+
+      .nav-right img.icon {
+        height: 20px;
+        margin-left: 1rem;
+      }
+    }
+    /* Footer Styles */
+.footer {
+  background: url('foot.jpg') no-repeat center center/cover;
+  color: white;
+  font-family: 'ADLaM Display', cursive;
+}
+
+.footer-overlay {
+  padding: 2rem 1rem 1rem;
+  text-align: center;
+}
+
+.footer-columns {
+  display: flex;
+  justify-content: center;
+  gap: 5rem;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.column h3 {
+  margin-bottom: 0.5rem;
+  font-size: 1.5rem;
+}
+
+.column a {
+  color: white;
+  text-decoration: none;
+  margin: 0.3rem 0;
+  font-size: 1.2rem;
+  transition: color 0.3s ease;
+}
+
+.column a:hover {
+  color: #ddd;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.social-icons img {
+  width: 38px;
+  height: 38px;
+  cursor: pointer;
+}
+
+.footer-bottom {
+  background-color: #000;
+  color: white;
+  padding: 0.5rem;
+  font-size: 0.85rem;
+}
+/* Accessibility Section Styles */
+.accessibility-section {
+  font-family: 'ADLaM Display', cursive;
+  background-color: #fff;
+  padding: 2rem;
+}
+
+.accessibility-header {
+  background-color: #d0e7ff;
+  text-align: center;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+}
+
+.accessibility-header h1 {
+  color: #007BFF;
+  font-size: 2.2rem;
+  margin: 0;
+}
+
+.accessibility-content {
+  max-width: 900px;
+  margin: 0 auto;
+  color: black;
+  line-height: 1.6;
+}
+
+.accessibility-content h2 {
+  color: #007BFF;
+  font-size: 1.6rem;
+  margin-top: 2rem;
+}
+
+.accessibility-content p {
+  margin: 1rem 0;
+  font-size: 1.2rem;
+}
+
+.accessibility-content ul {
+  margin-left: 1.5rem;
+  padding-left: 1rem;
+}
+
+.accessibility-content li {
+  margin-bottom: 0.5rem;
+  font-size: 1.5rem;
+}
+
+.accessibility-content a {
+  color: #007BFF;
+  text-decoration: none;
+}
+
+.accessibility-content a:hover {
+  text-decoration: underline;
+}
+
+/* 📱 Media Queries */
+@media (max-width: 768px) {
+  .accessibility-header h1 {
+    font-size: 1.6rem;
+  }
+
+  .accessibility-content h2 {
+    font-size: 1.2rem;
+  }
+
+  .accessibility-content p,
+  .accessibility-content li {
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .accessibility-header h1 {
+    font-size: 1.4rem;
+  }
+
+  .accessibility-content h2 {
+    font-size: 1.1rem;
+  }
+
+  .accessibility-content p,
+  .accessibility-content li {
+    font-size: 0.9rem;
+  }
+}
+  </style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-left">
+      <img src="logo.png" alt="Logo" class="logo" />
+      <div class="nav-links">
+        <a href="home.html">Home</a>
+        <a href="our.html">Our Story</a>
+        <a href="tech.html">Technology</a>
+        <a href="shop.html">Shop</a>
+        <a href="faq.html">FAQ</a>
+        <a href="cont.html">Contact</a>
+      </div>
+    </div>
+    <div class="nav-right">
+  <a href="acc.html">
+    <img src="acc.jpg" alt="Account" class="icon" />
+  </a>
+  <a href="cart.html">
+    <img src="cart.png" alt="Cart" class="icon" />
+  </a>
+</div>
+  </nav>
+
+<section class="accessibility-section">
+  <header class="accessibility-header">
+    <h1>Accessibility Statement</h1>
+  </header>
+
+  <div class="accessibility-content">
+    <p>
+      We want everyone who visits ecfilterbottle.com to feel welcome and find the experience rewarding.
+    </p>
+
+    <h2>What are we doing?</h2>
+    <p>
+      To help us make the Ec Filter Bottle website a positive place for everybody, we've been using the Web Content Accessibility Guidelines (WCAG) 2.1. These guidelines explain how to make web content more accessible for people with disabilities, and user-friendly for everyone.
+    </p>
+
+    <h2>How are we doing?</h2>
+    <p>
+      We've worked hard to make the Ec Filter Bottle website accessible and will continue to improve our accessibility. We monitor the website regularly to maintain this, but if you do find any problems, please get in touch. We'd like to hear from you in any of the following ways:
+    </p>
+    <ul>
+      <li>Email us at <a href="mailto:info@ecfilterbottle.com">info@ecfilterbottle.com</a></li>
+      <li>Call us at (123) 456-7890</li>
+      <li>Get in touch on our <a href="contact.html">contact page</a></li>
+    </ul>
+  </div>
+</section>
+
+
+</body>
+<!-- Footer Section -->
+<footer class="footer">
+  <div class="footer-overlay">
+    <div class="footer-columns">
+      <div class="column">
+        <h3>Quick Links</h3>
+        <a href="home.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="our.html">Our Story</a>
+      </div>
+      <div class="column">
+        <h3>Products</h3>
+        <a href="shop.html">Water Bottles</a>
+        <a href="shop.html">Accessories</a>
+      </div>
+      <div class="column">
+        <h3>Customer Service</h3>
+        <a href="cont.html">Contact</a>
+        <a href="acc.html">Account</a>
+        <a href="cart.html">Cart</a>
+        <a href="track.html">Tracking Order</a>
+      </div>
+      <div class="column">
+        <h3>Policies</h3>
+        <a href="term.html">Terms & Condition</a>
+        <a href="acce.html">Accessibility Statement</a>
+        <a href="ref.html">Refund & Return Policy</a>
+      </div>
+    </div>
+
+    <div class="social-icons">
+      <img src="face.jpg" alt="Facebook" />
+      <img src="in.jpg" alt="Instagram" />
+      <img src="tw.jpg" alt="Twitter" />
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Ec Filter Bottles. All Rights Reserved</p>
+    </div>
+  </div>
+</footer>
+</html>

@@ -1,0 +1,921 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>White Navbar</title>
+  <link href="https://fonts.googleapis.com/css2?family=ADLaM+Display&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'ADLaM Display', cursive;
+    }
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: white;
+      padding: 0.5rem 2rem;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    .nav-left,
+    .nav-right {
+      display: flex;
+      align-items: center;
+    }
+
+    .nav-left img.logo {
+      height: 60px;
+      margin-right: 2rem;
+    }
+
+    .nav-links a {
+      margin-right: 1.5rem;
+      text-decoration: none;
+      color: #007BFF;
+      font-size: 1.2rem;
+      transition: color 0.3s ease;
+    }
+
+    .nav-links a:hover {
+      color: #0056b3;
+    }
+
+    .nav-right img.icon {
+      height: 35px;
+      margin-left: 1.5rem;
+      cursor: pointer;
+    }
+
+    @media (max-width: 768px) {
+      .nav-links a {
+        margin-right: 1rem;
+        font-size: 0.9rem;
+      }
+
+      .nav-right img.icon {
+        height: 20px;
+        margin-left: 1rem;
+      }
+    }
+    /* Footer Styles */
+.footer {
+  background: url('foot.jpg') no-repeat center center/cover;
+  color: white;
+  font-family: 'ADLaM Display', cursive;
+}
+
+.footer-overlay {
+  padding: 2rem 1rem 1rem;
+  text-align: center;
+}
+
+.footer-columns {
+  display: flex;
+  justify-content: center;
+  gap: 5rem;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.column h3 {
+  margin-bottom: 0.5rem;
+  font-size: 1.5rem;
+}
+
+.column a {
+  color: white;
+  text-decoration: none;
+  margin: 0.3rem 0;
+  font-size: 1.2rem;
+  transition: color 0.3s ease;
+}
+
+.column a:hover {
+  color: #ddd;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.social-icons img {
+  width: 38px;
+  height: 38px;
+  cursor: pointer;
+}
+
+.footer-bottom {
+  background-color: #000;
+  color: white;
+  padding: 0.5rem;
+  font-size: 0.85rem;
+}
+/* Banner Styles */
+.auto-banner {
+  text-align: center;
+  padding: 2rem 1rem;
+  background-color: #fff;
+}
+
+.banner-container {
+  position: relative;
+  max-width: 1000px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.banner-image {
+  width: 100%;
+  display: none;
+  border-radius: 8px;
+  transition: opacity 0.5s ease;
+}
+
+.banner-image.active {
+  display: block;
+}
+
+.dot-container {
+  margin-top: 1rem;
+}
+
+.dot {
+  height: 14px;
+  width: 14px;
+  margin: 0 6px;
+  background-color: #007BFF;
+  border-radius: 50%;
+  display: inline-block;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.dot.active {
+  background-color: #0056b3;
+}
+
+/* 📱 Media Queries */
+@media (max-width: 768px) {
+  .banner-container {
+    max-width: 100%;
+  }
+
+  .dot {
+    height: 12px;
+    width: 12px;
+    margin: 0 4px;
+  }
+}
+
+@media (max-width: 480px) {
+  .dot {
+    height: 10px;
+    width: 10px;
+    margin: 0 3px;
+  }
+}
+/* Image Row Layout */
+.image-row {
+  display: flex;
+  gap: 2rem;
+  padding: 2rem;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  background-color: #fff;
+  font-family: 'ADLaM Display', cursive;
+}
+
+.image-left,
+.image-right {
+  flex: 1;
+  min-width: 380px;
+  position: relative;
+  text-align: center;
+}
+
+.image-left img,
+.image-right img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 8px;
+  display: none;
+}
+
+.image-left img.active,
+.image-right img {
+  display: block;
+}
+
+/* 📱 Media Queries */
+@media (max-width: 768px) {
+  .image-row {
+    flex-direction: column;
+    gap: 1.5rem;
+    padding: 1.5rem;
+  }
+
+  .image-left img,
+  .image-right img {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .image-row {
+    padding: 1rem;
+  }
+
+  .image-left img,
+  .image-right img {
+    border-radius: 6px;
+  }
+}
+/* Virus Banner Section */
+.virus-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff;
+  font-family: 'ADLaM Display', cursive;
+  padding: 2rem;
+  gap: 2rem;
+}
+.virus-left {
+  flex: 1.6; /* Increased from 1 to 1.4 for wider space */
+  min-width: 320px;
+  background-color: #007BFF;
+  border-top-right-radius: 100% 75%;
+  border-bottom-right-radius: 100% 75%;
+  padding: 4rem 2rem;
+  color: white;
+  text-align: left;
+  height: 100%;
+}
+.text-box p {
+  line-height: 1.6;
+  font-size: 1.1rem;
+}
+
+.virus-right {
+  flex: 1;
+  min-width: 280px;
+  text-align: center;
+}
+
+.virus-right img {
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+/* 📱 Media Queries */
+@media (max-width: 768px) {
+  .virus-banner {
+    flex-direction: column;
+    padding: 1.5rem;
+  }
+
+  .virus-left {
+    border-radius: 0;
+    text-align: center;
+  }
+
+  .text-box p {
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .text-box p {
+    font-size: 0.9rem;
+  }
+
+  .virus-left {
+    padding: 1rem;
+  }
+}
+/* Swiss Banner Section */
+.swiss-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff;
+  font-family: 'ADLaM Display', cursive;
+  padding: 2rem;
+  gap: 2rem;
+}
+
+.swiss-left {
+  flex: 1;
+  min-width: 280px;
+  text-align: center;
+}
+
+.swiss-left img {
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+.swiss-right {
+  flex: 3.1;
+  min-width: 320px;
+  background-color: #007BFF;
+  border-top-left-radius: 100% 75%;
+  border-bottom-left-radius: 100% 75%;
+  padding: 4rem 2rem;
+  color: white;
+  text-align: left;
+  height: 120%;
+}
+
+.text-box p {
+  line-height: 1.6;
+  font-size: 1rem;
+}
+
+/* 📱 Media Queries */
+@media (max-width: 768px) {
+  .swiss-banner {
+    flex-direction: column-reverse;
+    padding: 1.5rem;
+  }
+
+  .swiss-right {
+    border-radius: 0;
+    text-align: center;
+    padding: 2rem 1rem;
+  }
+
+  .text-box p {
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .text-box p {
+    font-size: 0.9rem;
+  }
+
+  .swiss-right {
+    padding: 1rem;
+  }
+}
+/* Eco Square Section */
+.eco-square-section {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff;
+  font-family: 'ADLaM Display', cursive;
+  padding: 2rem;
+  gap: 2rem;
+}
+
+.eco-left {
+  flex: 1.4;
+  min-width: 320px;
+  background-color: #007BFF;
+  color: white;
+  padding: 3rem 2rem;
+  border-radius: 12px;
+  box-sizing: border-box;
+}
+
+.eco-left ul {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+}
+
+.eco-left li {
+  margin-bottom: 1rem;
+  line-height: 1.6;
+  font-size: 1rem;
+}
+
+.eco-right {
+  flex: 1;
+  min-width: 280px;
+  text-align: center;
+}
+
+.eco-right img {
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+/* 📱 Media Queries */
+@media (max-width: 768px) {
+  .eco-square-section {
+    flex-direction: column;
+    padding: 1.5rem;
+  }
+
+  .eco-left {
+    text-align: center;
+    padding: 2rem 1rem;
+  }
+
+  .eco-left li {
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .eco-left li {
+    font-size: 0.9rem;
+  }
+
+  .eco-left {
+    padding: 1rem;
+  }
+}
+/* Promo Section Layout */
+.promo-section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  padding: 2rem;
+  justify-content: center;
+  align-items: center;
+  background-color: #fff;
+  font-family: 'ADLaM Display', cursive;
+}
+
+/* Left Side */
+.promo-left {
+  flex: 1;
+  min-width: 280px;
+  position: relative;
+  text-align: center;
+}
+
+.promo-image {
+  position: relative;
+  display: inline-block;
+}
+
+.promo-image img {
+  width: 100%;
+  max-width: 500px; /* Increased from 400px */
+  height: auto;
+  border-radius: 8px;
+}
+
+
+.shop-btn {
+  position: absolute;
+  bottom: 10%;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: white;
+  color: #007BFF;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+/* Right Side */
+.promo-right {
+  flex: 1.2;
+  min-width: 280px;
+  position: relative;
+  max-width: 500px;
+  height: auto;
+  text-align: center;
+}
+
+.promo-right img {
+  width: 100%;
+  height: 80%;
+  border-radius: 8px;
+  display: none;
+}
+
+.promo-right img.active {
+  display: block;
+}
+
+/* 📱 Media Queries */
+@media (max-width: 768px) {
+  .promo-section {
+    flex-direction: column;
+    padding: 1.5rem;
+  }
+
+  .shop-btn {
+    font-size: 0.95rem;
+    padding: 0.5rem 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .shop-btn {
+    font-size: 0.9rem;
+    padding: 0.4rem 0.8rem;
+  }
+}
+/* Review Section Layout */
+.review-section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  padding: 2rem;
+  background-color: #f0f0f0;
+  font-family: 'ADLaM Display', cursive;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* Left Side */
+.review-left {
+  flex: 1;
+  min-width: 280px;
+  background-color: #f0f0f0;
+  color: #007BFF;
+  font-size: 1.8rem;
+  font-weight: bold;
+  padding: 1rem;
+}
+
+/* Right Side */
+.review-right {
+  flex: 2;
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* Review Cards */
+.review-card {
+  background-color: white;
+  color: black;
+  padding: 1.5rem;
+  border-radius: 8px;
+  width: 300px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  position: relative;
+  overflow: hidden;
+}
+
+.review-card .review {
+  display: none;
+  animation: fade 0.5s ease-in-out;
+}
+
+.review-card .review.active {
+  display: block;
+}
+
+.review h3 {
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+.stars {
+  text-align: center;
+  color: gold;
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.review p {
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+/* Fade Animation */
+@keyframes fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* 📱 Media Queries */
+@media (max-width: 768px) {
+  .review-section {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .review-left {
+    text-align: center;
+    font-size: 1.5rem;
+  }
+
+  .review-card {
+    width: 90%;
+  }
+}
+
+@media (max-width: 480px) {
+  .review-left {
+    font-size: 1.3rem;
+  }
+
+  .review p {
+    font-size: 0.9rem;
+  }
+}
+  </style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-left">
+      <img src="logo.png" alt="Logo" class="logo" />
+      <div class="nav-links">
+        <a href="home.html">Home</a>
+        <a href="our.html">Our Story</a>
+        <a href="tech.html">Technology</a>
+        <a href="shop.html">Shop</a>
+        <a href="faq.html">FAQ</a>
+        <a href="cont.html">Contact</a>
+      </div>
+    </div>
+      <div class="nav-right">
+  <a href="acc.html">
+    <img src="acc.jpg" alt="Account" class="icon" />
+  </a>
+  <a href="cart.html">
+    <img src="cart.png" alt="Cart" class="icon" />
+  </a>
+</div>
+  </nav>
+
+<section class="auto-banner">
+  <div class="banner-container">
+    <img src="hban1.png" class="banner-image active" alt="Image 1" />
+    <img src="hban2.png" class="banner-image" alt="Image 2" />
+    <img src="hban3.png" class="banner-image" alt="Image 3" />
+    <img src="hban4.png" class="banner-image" alt="Image 4" />
+  </div>
+
+  <div class="dot-container">
+    <span class="dot active" onclick="showImage(0)"></span>
+    <span class="dot" onclick="showImage(1)"></span>
+    <span class="dot" onclick="showImage(2)"></span>
+    <span class="dot" onclick="showImage(3)"></span>
+  </div>
+</section>
+
+<section class="image-row">
+  <div class="image-left">
+    <img src="hp1.png" class="slide active" alt="Slide 1" />
+    <img src="hp2.png" class="slide" alt="Slide 2" />
+    <img src="hp3.png" class="slide" alt="Slide 3" />
+    <img src="hp4.png" class="slide" alt="Slide 4" />
+    <img src="hp5.png" class="slide" alt="Slide 5" />
+  </div>
+
+  <div class="image-right">
+    <img src="hpp.png" alt="Static Image" />
+  </div>
+</section>
+
+<section class="virus-banner">
+  <div class="virus-left">
+    <div class="text-box">
+      <p>
+        Most water filter bottles miss viruses. Ours doesn't.<br>
+        Whether you're hiking, camping, or traveling abroad, you need a water filtration<br>
+        bottle you can count on.<br>
+        Contaminated water can carry viruses like Hepatitis A—and most filtered water<br>
+        bottles don't remove viruses. Our water filtration bottle captures viruses other<br>
+        bottles miss.<br>
+        Made from sugarcane bioplastic, it's the most eco-friendly water purifier bottle<br>
+        available and trusted by 500,000+ adventurers worldwide.
+      </p>
+    </div>
+  </div>
+
+  <div class="virus-right">
+    <img src="hbo1.png" alt="Water Purifier Bottle" />
+  </div>
+</section>
+
+<section class="swiss-banner">
+  <div class="swiss-left">
+    <img src="hom1.png" alt="Swiss Engineered Bottle" />
+  </div>
+
+  <div class="swiss-right">
+    <div class="text-box">
+      <p>
+        Swiss engineered, our bottle and filters deliver pure water fast. They work by simply filling and squeezing the bottle as you would with any sport bottle. No chemicals, no hard pressing, no suction and no straws.<br><br>
+        They are made of odorless FDA-compliant food grade materials which do not emit chemicals in warm weather. They are also BPA and phthalate free, yet powerful enough to filter bacteria, pathogens, protozoa, some viruses and a host of other contaminants from water sources all around the world.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="eco-square-section">
+  <div class="eco-left">
+    <ul>
+      <li>Better protection for you. Better protection for your environment. Water Bottle filters viruses.</li>
+      <li>Buyer beware: "filtered" doesn't always mean safe. Most filtered water bottles use basic filters that can't eliminate dangerous viruses like Hepatitis A, leaving you at risk.</li>
+      <li>Ec Filter Bottle water filtration bottles use triple filtration technology.</li>
+      <li>The Filter water bottles combine three nano-filtration methods, including electropositive filtration, to capture even the smallest contaminants down to viruses as tiny as 0.03 microns.</li>
+      <li>Ec Filter Bottle is the most eco-friendly bottle available.</li>
+      <li>Crafted from durable, machine-washable sugarcane bioplastic (plastic from plants), our water purifier bottles are built to last. Each filter replaces 400 single-use plastic bottles, protecting both you and the planet.</li>
+    </ul>
+  </div>
+
+  <div class="eco-right">
+    <img src="hom2.png" alt="Eco Filter Bottle" />
+  </div>
+</section>
+
+<section class="promo-section">
+  <!-- Left Side: Static Image with Button -->
+  <div class="promo-left">
+    <div class="promo-image">
+      <img src="sban.png" alt="Promo Banner" />
+      <a href="shop.html" class="shop-btn">Shop Now</a>
+    </div>
+  </div>
+
+  <!-- Right Side: Auto-Sliding Carousel -->
+  <div class="promo-right">
+    <img src="stb1.png" class="slide active" alt="Slide 1" />
+    <img src="stb2.png" class="slide" alt="Slide 2" />
+    <img src="stb3.png" class="slide" alt="Slide 3" />
+  </div>
+</section>
+
+<section class="review-section">
+  <!-- Left Side -->
+  <div class="review-left">
+    <h2>What our customer says</h2>
+  </div>
+
+  <!-- Right Side: 3 Review Cards -->
+  <div class="review-right">
+    <!-- Card 1 -->
+    <div class="review-card" id="card1">
+      <div class="review active">
+        <h3>Matt</h3>
+        <div class="stars">★★★★★</div>
+        <p>Water-Bottle was very responsive to my questions. Delivery was timely and having the water bottle gave us confidence about drinking water in South American countries.</p>
+      </div>
+      <div class="review">
+        <h3>Sharon</h3>
+        <div class="stars">★★★★★</div>
+        <p>I got this for trip to India and all the water I drank went through the filtration system in this bottle.</p>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="review-card" id="card2">
+      <div class="review active">
+        <h3>Matt</h3>
+        <div class="stars">★★★★★</div>
+        <p>Water-Bottle was very responsive to my questions. Delivery was timely and having the water bottle gave us confidence about drinking water in South American countries.</p>
+      </div>
+      <div class="review">
+        <h3>Matt</h3>
+        <div class="stars">★★★★★</div>
+        <p>Water-Bottle was very responsive to my questions. Delivery was timely and having the water bottle gave us confidence about drinking water in South American countries.</p>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="review-card" id="card3">
+      <div class="review active">
+        <h3>Kim Twohig</h3>
+        <div class="stars">★★★★★</div>
+        <p>This product was excellent and with travelling to Africa, had no problems at all and was not concerned about the water in Africa. Perfect for travel.</p>
+      </div>
+      <div class="review">
+        <h3>Sharon</h3>
+        <div class="stars">★★★★★</div>
+        <p>I got this for trip to India and all the water I drank went through the filtration system in this bottle.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  function cycleReviews(cardId) {
+    const reviews = document.querySelectorAll(`#${cardId} .review`);
+    let index = 0;
+
+    setInterval(() => {
+      reviews.forEach((r, i) => r.classList.toggle('active', i === index));
+      index = (index + 1) % reviews.length;
+    }, 1000);
+  }
+
+  cycleReviews('card1');
+  cycleReviews('card2');
+  cycleReviews('card3');
+</script>
+
+<script>
+  let currentSlide = 0;
+  const slides1 = document.querySelectorAll('.promo-right .slide');
+
+  function rotateSlides() {
+    slides1.forEach((img, i) => {
+      img.classList.toggle('active', i === currentSlide);
+    });
+    currentSlide = (currentSlide + 1) % slides1.length;
+  }
+
+  setInterval(rotateSlides, 2000); // Change every 2 seconds
+</script>
+
+<script>
+  let current = 0;
+  const slides = document.querySelectorAll('.image-left .slide');
+
+  function cycleSlides() {
+    slides.forEach((img, i) => {
+      img.classList.toggle('active', i === current);
+    });
+    current = (current + 1) % slides.length;
+  }
+
+  setInterval(cycleSlides, 1000); // Change every 1 second
+</script>
+
+<script>
+  let currentIndex = 0;
+  const images = document.querySelectorAll('.banner-image');
+  const dots = document.querySelectorAll('.dot');
+
+  function showImage(index) {
+    images.forEach((img, i) => {
+      img.classList.toggle('active', i === index);
+    });
+    dots.forEach((dot, i) => {
+      dot.classList.toggle('active', i === index);
+    });
+    currentIndex = index;
+  }
+
+  function autoSlide() {
+    currentIndex = (currentIndex + 1) % images.length;
+    showImage(currentIndex);
+  }
+
+  setInterval(autoSlide, 4000); // Change image every 4 seconds
+</script>
+</body>
+<!-- Footer Section -->
+<footer class="footer">
+  <div class="footer-overlay">
+    <div class="footer-columns">
+      <div class="column">
+        <h3>Quick Links</h3>
+        <a href="home.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="our.html">Our Story</a>
+      </div>
+      <div class="column">
+        <h3>Products</h3>
+        <a href="shop.html">Water Bottles</a>
+        <a href="shop.html">Accessories</a>
+      </div>
+      <div class="column">
+        <h3>Customer Service</h3>
+        <a href="cont.html">Contact</a>
+        <a href="acc.html">Account</a>
+        <a href="cart.html">Cart</a>
+        <a href="track.html">Tracking Order</a>
+      </div>
+      <div class="column">
+        <h3>Policies</h3>
+        <a href="term.html">Terms & Condition</a>
+        <a href="acce.html">Accessibility Statement</a>
+        <a href="ref.html">Refund & Return Policy</a>
+      </div>
+    </div>
+
+    <div class="social-icons">
+      <img src="face.jpg" alt="Facebook" />
+      <img src="in.jpg" alt="Instagram" />
+      <img src="tw.jpg" alt="Twitter" />
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Ec Filter Bottles. All Rights Reserved</p>
+    </div>
+  </div>
+</footer>
+</html>

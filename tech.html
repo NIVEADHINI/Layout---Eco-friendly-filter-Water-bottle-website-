@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>White Navbar</title>
+  <link href="https://fonts.googleapis.com/css2?family=ADLaM+Display&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'ADLaM Display', cursive;
+    }
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: white;
+      padding: 0.5rem 2rem;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    .nav-left,
+    .nav-right {
+      display: flex;
+      align-items: center;
+    }
+
+    .nav-left img.logo {
+      height: 60px;
+      margin-right: 2rem;
+    }
+
+    .nav-links a {
+      margin-right: 1.5rem;
+      text-decoration: none;
+      color: #007BFF;
+      font-size: 1.2rem;
+      transition: color 0.3s ease;
+    }
+
+    .nav-links a:hover {
+      color: #0056b3;
+    }
+
+    .nav-right img.icon {
+      height: 35px;
+      margin-left: 1.5rem;
+      cursor: pointer;
+    }
+
+    @media (max-width: 768px) {
+      .nav-links a {
+        margin-right: 1rem;
+        font-size: 0.9rem;
+      }
+
+      .nav-right img.icon {
+        height: 20px;
+        margin-left: 1rem;
+      }
+    }
+    /* Footer Styles */
+.footer {
+  background: url('foot.jpg') no-repeat center center/cover;
+  color: white;
+  font-family: 'ADLaM Display', cursive;
+}
+
+.footer-overlay {
+  padding: 2rem 1rem 1rem;
+  text-align: center;
+}
+
+.footer-columns {
+  display: flex;
+  justify-content: center;
+  gap: 5rem;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.column h3 {
+  margin-bottom: 0.5rem;
+  font-size: 1.5rem;
+}
+
+.column a {
+  color: white;
+  text-decoration: none;
+  margin: 0.3rem 0;
+  font-size: 1.2rem;
+  transition: color 0.3s ease;
+}
+
+.column a:hover {
+  color: #ddd;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.social-icons img {
+  width: 38px;
+  height: 38px;
+  cursor: pointer;
+}
+
+.footer-bottom {
+  background-color: #000;
+  color: white;
+  padding: 0.5rem;
+  font-size: 0.85rem;
+}
+/* Full Banner Styles */
+.full-banner {
+  background: url('teban.png') no-repeat center center/cover;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  color: white;
+  font-family: 'ADLaM Display', cursive;
+  text-align: center;
+}
+@media (max-width: 1024px) {
+  .full-banner {
+    height: 60vh;
+  }
+}
+
+@media (max-width: 768px) {
+  .full-banner {
+    height: 50vh;
+    padding: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .full-banner {
+    height: 40vh;
+  }
+
+  .full-banner h1 {
+    font-size: 1.6rem;
+  }
+
+  .full-banner p {
+    font-size: 0.85rem;
+  }
+}
+/* Base Styles */
+.tech-section {
+  font-family: 'ADLaM Display', cursive;
+  background-color: #fff;
+  padding: 2rem 1rem;
+}
+
+.tech-header {
+  background-color: #d0e7ff;
+  text-align: center;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+}
+
+.tech-header h1 {
+  color: #007BFF;
+  font-size: 2.2rem;
+  margin: 0;
+}
+
+.highlight {
+  font-size: 1.5rem;
+  color: #007BFF;
+  font-weight: bold;
+}
+.center {
+  text-align: center;
+}
+
+.tech-intro {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+}
+
+.tech-left,
+.tech-right {
+  flex: 1;
+  min-width: 280px;
+}
+
+.tech-right img {
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+.tech-performance p {
+  margin: 1rem 0;
+  font-size: 1.5rem;
+  color: black;
+}
+
+.large-image {
+  width: 100%;
+  max-width: 900px;
+  margin: 1rem auto;
+  display: block;
+  border-radius: 8px;
+}
+
+.tech-contaminants {
+  margin-top: 2rem;
+}
+
+.contaminant-menu {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.contaminant-menu button {
+  background-color: #f0f8ff;
+  border: 1px solid #007BFF;
+  color: #007BFF;
+  padding: 0.6rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  font-size: 0.95rem;
+}
+
+.contaminant-menu button:hover {
+  background-color: #007BFF;
+  color: white;
+}
+
+.contaminant-content {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+  align-items: center;
+}
+
+.contaminant-content .text {
+  flex: 1;
+  min-width: 280px;
+}
+
+.contaminant-content .text h3 {
+  color: #007BFF;
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+}
+
+.contaminant-content .text p {
+  font-size: 1rem;
+  color: black;
+  line-height: 1.6;
+}
+
+.contaminant-content .image {
+  flex: 1;
+  min-width: 280px;
+}
+
+.contaminant-content .image img {
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+/* 📱 Media Queries */
+@media (max-width: 768px) {
+  .tech-header h1 {
+    font-size: 1.6rem;
+  }
+
+  .tech-left p,
+  .tech-performance p,
+  .contaminant-content .text p {
+    font-size: 0.95rem;
+  }
+
+  .contaminant-menu button {
+    font-size: 0.9rem;
+    padding: 0.5rem 0.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .tech-header h1 {
+    font-size: 1.4rem;
+  }
+
+  .contaminant-menu {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .contaminant-menu button {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  .contaminant-content {
+    flex-direction: column;
+  }
+}
+  </style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-left">
+      <img src="logo.png" alt="Logo" class="logo" />
+      <div class="nav-links">
+        <a href="home.html">Home</a>
+        <a href="our.html">Our Story</a>
+        <a href="tech.html">Technology</a>
+        <a href="shop.html">Shop</a>
+        <a href="faq.html">FAQ</a>
+        <a href="cont.html">Contact</a>
+      </div>
+    </div>
+    <div class="nav-right">
+  <a href="acc.html">
+    <img src="acc.jpg" alt="Account" class="icon" />
+  </a>
+  <a href="cart.html">
+    <img src="cart.png" alt="Cart" class="icon" />
+  </a>
+</div>
+  </nav>
+
+<section class="full-banner">
+</section>
+
+<section class="tech-section">
+  <header class="tech-header">
+    <h1>Technology</h1>
+  </header>
+
+  <div class="tech-intro">
+    <div class="tech-left">
+      <h2 class="highlight">Our Original Filter</h2>
+      <p>
+        Less than a millimeter in thickness, the filtration media is activated when exposed to water. Using electro-adsorptive pulverized carbon, the material attracts and retains negatively charged particles and a host of contaminants lurking in water around the world.
+      </p>
+    </div>
+    <div class="tech-right">
+      <img src="tp0.png" alt="Filter Technology" />
+    </div>
+  </div>
+
+  <div class="tech-performance">
+    <h2 class="highlight center">Performance</h2>
+    <p class="center">
+      EPA and NSF approved lab tests show substantial retention of a variety of waterborne contaminants lurking in sources around the world.
+    </p>
+    <img src="tp1.png" alt="Performance Chart" class="large-image" />
+  </div>
+
+  <div class="tech-contaminants">
+    <h2 class="highlight center">Learn About Contaminants</h2>
+    <div class="contaminant-menu">
+      <button onclick="showContaminant('lead')">Lead</button>
+      <button onclick="showContaminant('giardia')">Giardia</button>
+      <button onclick="showContaminant('crypto')">Cryptosporidium</button>
+      <button onclick="showContaminant('chlorine')">Chlorine</button>
+      <button onclick="showContaminant('microplastics')">Microplastics</button>
+      <button onclick="showContaminant('ecoli')">Escherichia coli</button>
+      <button onclick="showContaminant('bpa')">Bisphenol A (BPA)</button>
+    </div>
+
+    <div class="contaminant-content" id="contaminant-block">
+      <!-- Dynamic content will appear here -->
+    </div>
+
+    <img src="tp2.png" alt="Technology Summary" class="large-image" />
+  </div>
+</section>
+<script>
+  const contaminantData = {
+    lead: {
+      title: "Lead",
+      text: "Lead can enter drinking water when plumbing materials that contain lead corrode, especially where the water has high acidity or low mineral content. Common sources include lead pipes, faucets, and fixtures.",
+      image: "t1.png"
+    },
+    giardia: {
+      title: "Giardia",
+      text: "Giardiasis is an intestinal infection caused by a microscopic parasite called Giardia. It lives in water and causes symptoms like diarrhea, bloating, cramps, and fatigue.",
+      image: "t2.png"
+    },
+    crypto: {
+      title: "Cryptosporidium",
+      text: "Cryptosporidium is a parasite that causes gastrointestinal illness with watery diarrhea and sometimes respiratory symptoms.",
+      image: "t3.png"
+    },
+    chlorine: {
+      title: "Chlorine",
+      text: "Chlorine is a reactive chemical element used in water treatment. It is a yellow-green gas at room temperature and a strong oxidizing agent.",
+      image: "t4.png"
+    },
+    microplastics: {
+      title: "Microplastics",
+      text: "Microplastics are small plastic particles (<5mm) found in cosmetics, clothing, and packaging. They enter the environment through waste and pollution.",
+      image: "t5.png"
+    },
+    ecoli: {
+      title: "Escherichia coli",
+      text: "E. coli is a group of bacteria that can cause infections in the gut, urinary tract, and more. Some strains produce toxins and cause severe illness.",
+      image: "t6.png"
+    },
+    bpa: {
+      title: "Bisphenol A (BPA)",
+      text: "BPA is an industrial chemical used in plastics and resins. It's found in water bottles, food containers, and coatings inside metal products.",
+      image: "t7.png"
+    }
+  };
+
+  function showContaminant(key) {
+    const data = contaminantData[key];
+    const block = document.getElementById("contaminant-block");
+    block.innerHTML = `
+      <div class="text">
+        <h3>${data.title}</h3>
+        <p>${data.text}</p>
+      </div>
+      <div class="image">
+        <img src="${data.image}" alt="${data.title}" />
+      </div>
+    `;
+  }
+</script>
+
+
+</body>
+<!-- Footer Section -->
+<footer class="footer">
+  <div class="footer-overlay">
+    <div class="footer-columns">
+      <div class="column">
+        <h3>Quick Links</h3>
+        <a href="home.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="our.html">Our Story</a>
+      </div>
+      <div class="column">
+        <h3>Products</h3>
+        <a href="shop.html">Water Bottles</a>
+        <a href="shop.html">Accessories</a>
+      </div>
+      <div class="column">
+        <h3>Customer Service</h3>
+        <a href="cont.html">Contact</a>
+        <a href="acc.html">Account</a>
+        <a href="cart.html">Cart</a>
+        <a href="track.html">Tracking Order</a>
+      </div>
+      <div class="column">
+        <h3>Policies</h3>
+        <a href="term.html">Terms & Condition</a>
+        <a href="acce.html">Accessibility Statement</a>
+        <a href="ref.html">Refund & Return Policy</a>
+      </div>
+    </div>
+
+    <div class="social-icons">
+      <img src="face.jpg" alt="Facebook" />
+      <img src="in.jpg" alt="Instagram" />
+      <img src="tw.jpg" alt="Twitter" />
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Ec Filter Bottles. All Rights Reserved</p>
+    </div>
+  </div>
+</footer>
+</html>

@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>White Navbar</title>
+  <link href="https://fonts.googleapis.com/css2?family=ADLaM+Display&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'ADLaM Display', cursive;
+    }
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: white;
+      padding: 0.5rem 2rem;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    .nav-left,
+    .nav-right {
+      display: flex;
+      align-items: center;
+    }
+
+    .nav-left img.logo {
+      height: 60px;
+      margin-right: 2rem;
+    }
+
+    .nav-links a {
+      margin-right: 1.5rem;
+      text-decoration: none;
+      color: #007BFF;
+      font-size: 1.2rem;
+      transition: color 0.3s ease;
+    }
+
+    .nav-links a:hover {
+      color: #0056b3;
+    }
+
+    .nav-right img.icon {
+      height: 35px;
+      margin-left: 1.5rem;
+      cursor: pointer;
+    }
+
+    @media (max-width: 768px) {
+      .nav-links a {
+        margin-right: 1rem;
+        font-size: 0.9rem;
+      }
+
+      .nav-right img.icon {
+        height: 20px;
+        margin-left: 1rem;
+      }
+    }
+    /* Footer Styles */
+.footer {
+  background: url('foot.jpg') no-repeat center center/cover;
+  color: white;
+  font-family: 'ADLaM Display', cursive;
+}
+
+.footer-overlay {
+  padding: 2rem 1rem 1rem;
+  text-align: center;
+}
+
+.footer-columns {
+  display: flex;
+  justify-content: center;
+  gap: 5rem;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.column h3 {
+  margin-bottom: 0.5rem;
+  font-size: 1.5rem;
+}
+
+.column a {
+  color: white;
+  text-decoration: none;
+  margin: 0.3rem 0;
+  font-size: 1.2rem;
+  transition: color 0.3s ease;
+}
+
+.column a:hover {
+  color: #ddd;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.social-icons img {
+  width: 38px;
+  height: 38px;
+  cursor: pointer;
+}
+
+.footer-bottom {
+  background-color: #000;
+  color: white;
+  padding: 0.5rem;
+  font-size: 0.85rem;
+}
+/* Refund Section Styles */
+.refund-section {
+  font-family: 'ADLaM Display', cursive;
+  background-color: #fff;
+  padding: 2rem;
+}
+
+.refund-header {
+  background-color: #d0e7ff;
+  text-align: center;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+}
+
+.refund-header h1 {
+  color: #007BFF;
+  font-size: 2.2rem;
+  margin: 0;
+}
+
+.refund-content {
+  max-width: 900px;
+  margin: 0 auto;
+  color: black;
+  line-height: 1.6;
+}
+
+.refund-content h2 {
+  color: #007BFF;
+  font-size: 1.6rem;
+  margin-top: 2rem;
+}
+
+.refund-content p {
+  margin: 1rem 0;
+  font-size: 1.4rem;
+}
+
+.refund-content ul {
+  margin-left: 1.5rem;
+  padding-left: 1rem;
+}
+
+.refund-content li {
+  margin-bottom: 0.5rem;
+  font-size: 1.4rem;
+}
+
+.refund-content a {
+  color: #007BFF;
+  text-decoration: none;
+}
+
+.refund-content a:hover {
+  text-decoration: underline;
+}
+
+/* 📱 Media Queries */
+@media (max-width: 768px) {
+  .refund-header h1 {
+    font-size: 1.6rem;
+  }
+
+  .refund-content h2 {
+    font-size: 1.2rem;
+  }
+
+  .refund-content p,
+  .refund-content li {
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .refund-header h1 {
+    font-size: 1.4rem;
+  }
+
+  .refund-content h2 {
+    font-size: 1.1rem;
+  }
+
+  .refund-content p,
+  .refund-content li {
+    font-size: 0.9rem;
+  }
+}
+  </style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-left">
+      <img src="logo.png" alt="Logo" class="logo" />
+      <div class="nav-links">
+        <a href="home.html">Home</a>
+        <a href="our.html">Our Story</a>
+        <a href="tech.html">Technology</a>
+        <a href="shop.html">Shop</a>
+        <a href="faq.html">FAQ</a>
+        <a href="cont.html">Contact</a>
+      </div>
+    </div>
+    <div class="nav-right">
+  <a href="acc.html">
+    <img src="acc.jpg" alt="Account" class="icon" />
+  </a>
+  <a href="cart.html">
+    <img src="cart.png" alt="Cart" class="icon" />
+  </a>
+</div>
+  </nav>
+
+<section class="refund-section">
+  <header class="refund-header">
+    <h1>Accessibility Statement</h1>
+  </header>
+
+  <div class="refund-content">
+    <p>
+      We stand by what we sell. If you're not fully satisfied, you may return your purchase for replacement or refund within 60 days of purchase.
+    </p>
+
+    <h2>Standard Order (everything except Buy with Prime)</h2>
+    <p>
+      To initiate a return, just <a href="#">click here</a>. Once we receive your request, we will send you a customized label to return your order. Once received, a refund is issued.
+    </p>
+
+    <h2>Buy with Prime Ordered</h2>
+    <ul>
+      <li>Step 1: Open the order confirmation email and choose View Order.</li>
+      <li>Step 2: Choose Order Details to see the order details page.</li>
+      <li>Step 3: Choose Return on the order details page.</li>
+      <li>Step 4: Enter any additional information about the return, such as the reason for the return.</li>
+      <li>Step 5: Confirm the estimated refund amount and summary of the return details to create the return.</li>
+      <li>Step 6: From the return confirmation email, choose Print Return Label, and then attach the printed label to the package.</li>
+      <li>Step 7: Drop the return off at the location listed on the return label.</li>
+    </ul>
+
+    <h2>Refunds</h2>
+    <p>
+      Once your return is received and inspected, we will send you an email to notify you that we have received your returned item. We will also notify you of the approval or rejection of your refund. If approved, your refund will be processed and a credit will automatically be applied to your credit card or original method of payment.
+    </p>
+
+    <h2>Late or Missing Refunds</h2>
+    <p>
+      If you haven't received a refund yet, first check your bank account again. Then contact your credit card company—it may take some time before your refund is officially posted. Next, contact your bank. There is often some processing time before a refund is posted. If you've done all of this and still have not received your refund, please contact us at <a href="mailto:info@ecfilterbottle.cp">info@ecfilterbottle.cp</a>.
+    </p>
+
+    <h2>Need Help?</h2>
+    <p>
+      Contact us at <a href="mailto:info@ecfilterbottle.co">info@ecfilterbottle.co</a> for questions related to refunds and returns.
+    </p>
+  </div>
+</section>
+
+
+</body>
+<!-- Footer Section -->
+<footer class="footer">
+  <div class="footer-overlay">
+    <div class="footer-columns">
+      <div class="column">
+        <h3>Quick Links</h3>
+        <a href="home.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="our.html">Our Story</a>
+      </div>
+      <div class="column">
+        <h3>Products</h3>
+        <a href="shop.html">Water Bottles</a>
+        <a href="shop.html">Accessories</a>
+      </div>
+      <div class="column">
+        <h3>Customer Service</h3>
+        <a href="cont.html">Contact</a>
+        <a href="acc.html">Account</a>
+        <a href="cart.html">Cart</a>
+        <a href="track.html">Tracking Order</a>
+      </div>
+      <div class="column">
+        <h3>Policies</h3>
+        <a href="term.html">Terms & Condition</a>
+        <a href="acce.html">Accessibility Statement</a>
+        <a href="ref.html">Refund & Return Policy</a>
+      </div>
+    </div>
+
+    <div class="social-icons">
+      <img src="face.jpg" alt="Facebook" />
+      <img src="in.jpg" alt="Instagram" />
+      <img src="tw.jpg" alt="Twitter" />
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Ec Filter Bottles. All Rights Reserved</p>
+    </div>
+  </div>
+</footer>
+</html>

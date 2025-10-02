@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>White Navbar</title>
+  <link href="https://fonts.googleapis.com/css2?family=ADLaM+Display&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'ADLaM Display', cursive;
+    }
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: white;
+      padding: 0.5rem 2rem;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    .nav-left,
+    .nav-right {
+      display: flex;
+      align-items: center;
+    }
+
+    .nav-left img.logo {
+      height: 60px;
+      margin-right: 2rem;
+    }
+
+    .nav-links a {
+      margin-right: 1.5rem;
+      text-decoration: none;
+      color: #007BFF;
+      font-size: 1.2rem;
+      transition: color 0.3s ease;
+    }
+
+    .nav-links a:hover {
+      color: #0056b3;
+    }
+
+    .nav-right img.icon {
+      height: 35px;
+      margin-left: 1.5rem;
+      cursor: pointer;
+    }
+
+    @media (max-width: 768px) {
+      .nav-links a {
+        margin-right: 1rem;
+        font-size: 0.9rem;
+      }
+
+      .nav-right img.icon {
+        height: 20px;
+        margin-left: 1rem;
+      }
+    }
+    /* Footer Styles */
+.footer {
+  background: url('foot.jpg') no-repeat center center/cover;
+  color: white;
+  font-family: 'ADLaM Display', cursive;
+}
+
+.footer-overlay {
+  padding: 2rem 1rem 1rem;
+  text-align: center;
+}
+
+.footer-columns {
+  display: flex;
+  justify-content: center;
+  gap: 5rem;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.column h3 {
+  margin-bottom: 0.5rem;
+  font-size: 1.5rem;
+}
+
+.column a {
+  color: white;
+  text-decoration: none;
+  margin: 0.3rem 0;
+  font-size: 1.2rem;
+  transition: color 0.3s ease;
+}
+
+.column a:hover {
+  color: #ddd;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.social-icons img {
+  width: 38px;
+  height: 38px;
+  cursor: pointer;
+}
+
+.footer-bottom {
+  background-color: #000;
+  color: white;
+  padding: 0.5rem;
+  font-size: 0.85rem;
+}
+/* Terms Section Styles */
+.terms-section {
+  font-family: 'ADLaM Display', cursive;
+  background-color: #fff;
+  padding: 2rem;
+}
+
+.terms-header {
+  background-color: #d0e7ff;
+  text-align: center;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+}
+
+.terms-header h1 {
+  color: #007BFF;
+  font-size: 2rem;
+  margin: 0;
+}
+
+.terms-content {
+  max-width: 900px;
+  margin: 0 auto;
+  color: black;
+  line-height: 1.6;
+}
+
+.terms-content h2 {
+  color: #007BFF;
+  font-size: 1.3rem;
+  margin-top: 2rem;
+}
+
+.terms-content p {
+  margin: 1rem 0;
+  font-size: 1rem;
+}
+
+.terms-content ul {
+  margin-left: 1.5rem;
+  padding-left: 1rem;
+}
+
+.terms-content li {
+  margin-bottom: 0.5rem;
+  font-size: 1rem;
+}
+
+/* 📱 Media Queries */
+@media (max-width: 768px) {
+  .terms-header h1 {
+    font-size: 1.6rem;
+  }
+
+  .terms-content h2 {
+    font-size: 1.2rem;
+  }
+
+  .terms-content p,
+  .terms-content li {
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .terms-header h1 {
+    font-size: 1.4rem;
+  }
+
+  .terms-content h2 {
+    font-size: 1.1rem;
+  }
+
+  .terms-content p,
+  .terms-content li {
+    font-size: 0.9rem;
+  }
+}
+  </style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-left">
+      <img src="logo.png" alt="Logo" class="logo" />
+      <div class="nav-links">
+        <a href="home.html">Home</a>
+        <a href="our.html">Our Story</a>
+        <a href="tech.html">Technology</a>
+        <a href="shop.html">Shop</a>
+        <a href="faq.html">FAQ</a>
+        <a href="cont.html">Contact</a>
+      </div>
+    </div>
+    <div class="nav-right">
+  <a href="acc.html">
+    <img src="acc.jpg" alt="Account" class="icon" />
+  </a>
+  <a href="cart.html">
+    <img src="cart.png" alt="Cart" class="icon" />
+  </a>
+</div>
+  </nav>
+
+<section class="terms-section">
+  <header class="terms-header">
+    <h1>Terms and Conditions</h1>
+  </header>
+
+  <div class="terms-content">
+    <p>
+      Ec Filter Bottle and its affiliates provides access to the Ec Filter Bottle web site (the "web site") and sell our products to you subject to the conditions set out on this pages. Please read these conditions before using the Ec Filter Bottle web site. By using the Ec Filter Bottle web site, you signify your agreement to be bound by these conditions. </p>
+
+    <h2>Your Account</h2>
+    <p>
+     If you use the website, you are responsible for maintaining the confidentially of your account and password and for restricting access to your computer to prevent unauthorized access to your account. You agree to accept responsibility for all activates that occur under your account or password. You should take all necessary steps to ensure that the password is kept confidential and secure and should inform us immediately if you have any reason to believe that your password has become know to anyone else, or if the password is begin, or is likely to be, used in an unauthorized manner. Please ensure that the details you provide nus with are correct and complete and inform us immediately of any changes to the information that that you provided when registering. Ec Filter Bottle reserved the right to refuse access to the web site, terminate account, remove or edit content, or cancel order at our discretion. If we cancel an order, it will be without charge to you.
+ </p>
+
+    <h2>Privacy</h2>
+    <p>
+      Please review out private POLIY, WHICH ALSO GOVERNS YOUR VISIT TO Ec filter bottle,  to understand out practices. Access to Ec Filter Bottle
+
+    </p>
+
+    <p>
+We will do our utmost to ensure that availability of the web site will be uninterrupted and that transmissions will be error-Free. Howeve3r, due to the nature of the Internet, this cannot be guaranteed. Also your access to the web site may slops be occasionally suspended or restricted to allow for repairs, maintenance, or the introduction of new facilities or services. We will attempt to limit the frequency and duration ot any such suspension or restriction.
+    </p>
+
+    <h2>Licence for Website Access</h2>
+    <p>
+      Ec filter Bottle grants you a limited license to access and make personal use of this website, but not to download ?(other than page caching) or modify it, or any portion of it, except with
+express written consent of Ec Filter Bottle. This licences does not include sky resale or commercial use of this web site or its contents; any collection and use of any product listing, descriptions, or prices; any derivative use web site or its contents; any downloading or copyright of account information for the benefit of another merchant; or any use data mining, robots, or similar data gathering and extraction tools. This website or any portions of this website may not be reproduced, duplicate, copied, solid, resold, visiting or other wise exploited for any commercial purpose without our express written consent. You may not frame or use framing techniques to enclose any trademark, logo, or other proprietary information (including) images, text, page layout, or, form) of Water-to-Go and its affiliates without express written consent. You may not use any meta tags or Bottle. Any unauthorized use terminates use terminates the permission or license granted by Ec Filter Bottle. </p>
+
+    <p>
+       You are granted a limited, revocable, and non-exclusive right to create a hyperlink tot eh welcome page of Ec Filter Bottle as long as the link does not portray Ec Filter Bottle, its affiliates or their products or service in a false , misleading, derogatory, or otherwise offensive matter. You use any Ec Filter Bottle logo or other proprietary graphic or trademark as part of the link without our express written consent.
+    </p>
+
+    <h2>Your Conduct</h2>
+    <p>
+      You must not use the website in any way that causes, or is likely to cause, the web site or access to it to be interrupted, damaged or impaired in any way.
+You understand that you, not Ec Filter Bottle are responsible for all electronic communications and content sent from your computer to us and you must use the Web site for lawful purpose only. You must not use the web site for any of the following:
+
+    </p>
+    <ul>
+      <li>For fraudulent purpose, or in connections with a criminal offense or other unlawful activity.
+</li>
+      <li>To send, use or resue any material that is illegal, offensive, abusive, indecent, defamatory, obscene or meaning: or in breach of copyright, trademark, confidence, privacy or any other right; or is otherwise injurious to third parties; or objectionable; or which consists of or contains software viruses, political campaigning, commercial solicitation, chain letter, mass mailings or any 'spam'.
+</li>
+      <li>To cause annoyance or needless anxiety</li>
+    </ul>
+
+    <h2>Copyright and Database Right</h2>
+    <p>
+     All content included on the web site, such as text, photography's, graphics, logos, button icons, images, audio clips, digital downloads, data compilations and software, is the property of Ec Filter Bottle, its affiliates or its content on this web site is the exclusive property of Ec Filter Bottle and its affiliates and is protected by the USA & United Kingdom and International copyright and database right laws. All software used on this web site is the property of Ec Filter Bottle, our Affiliates or our software suppliers and is protected by the USA & united Kingdom and international copyright laws. you may not systematically extract and/or re-utilize parts of the web site, without Ec Filter Bottle express written consent. You also not create and/or publish your own database that features substantial (eg our prices and product listings) parts of this website without Ec Filter Bottle express written consent. </p>
+
+    <h2>Trademarks</h2>
+    <p>
+      Ec Filter Bottle and other marks indicated on our website are trademarks or registered trademarks if Ec Filter Bottle. Conditions Relating to the Sale of Products to you. This section deals with conditions relating to the sale of products by Ec Filter Bottle to you.
+
+    </p>
+
+    <h2>Our Contact</h2>
+    <p>
+      When you place an order to purchases a product from Ec Filter Bottle, we will send you e-mail confirming receipts of your order. The email confirmation will be produced automatically so that you have confirmation of your order details. An automatic confirmation does not necessarily means that we will be able to meet your order.
+
+    </p>
+
+    <h2>Product Information</h2>
+    <p>
+       In the event, a product is listed at an incorrect price, or with incorrect information, Ec Filter Bottle shall have the right to reuse or cancel any order placed for the product listed at the incorrect price. Ec Filter Bottle shall have the right to reuse or cancel any such order whether or not any such order has been confirmed and your credit card charged. If your Credit card has already been charged for
+Such purchases and your order is cancelled, Ec Filter Bottle shall issue a credit to your credit card in the amount of the charge. Although Ec Filter Bottle attempts to provide accurate information, it does not warrant or make any representations regarding the accuracy or reliability of the information on this site. Your use of the site is at your own risk.
+    </p>
+
+    <p>
+While we try to keep all our product images up to date - some goods may differ from the image when ordered. All variations or replacements will fulfill the same duty as those that are pictured.
+    </p>
+  </div>
+</section>
+
+
+</body>
+<!-- Footer Section -->
+<footer class="footer">
+  <div class="footer-overlay">
+    <div class="footer-columns">
+      <div class="column">
+        <h3>Quick Links</h3>
+        <a href="home.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="our.html">Our Story</a>
+      </div>
+      <div class="column">
+        <h3>Products</h3>
+        <a href="shop.html">Water Bottles</a>
+        <a href="shop.html">Accessories</a>
+      </div>
+      <div class="column">
+        <h3>Customer Service</h3>
+        <a href="cont.html">Contact</a>
+        <a href="acc.html">Account</a>
+        <a href="cart.html">Cart</a>
+        <a href="track.html">Tracking Order</a>
+      </div>
+      <div class="column">
+        <h3>Policies</h3>
+        <a href="term.html">Terms & Condition</a>
+        <a href="acce.html">Accessibility Statement</a>
+        <a href="ref.html">Refund & Return Policy</a>
+      </div>
+    </div>
+
+    <div class="social-icons">
+      <img src="face.jpg" alt="Facebook" />
+      <img src="in.jpg" alt="Instagram" />
+      <img src="tw.jpg" alt="Twitter" />
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Ec Filter Bottles. All Rights Reserved</p>
+    </div>
+  </div>
+</footer>
+</html>
